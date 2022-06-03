@@ -6,4 +6,4 @@
 
 [Specification](#Specification)
 
-[Link](https://github.com/spacexpanse/rod-core-wallet/tree/master/doc/spacexpanse "Specification" )
+[Link](https://github.com/spacexpanse/rod-core-wallet/tree/0.6.2/doc/spacexpanse "Specification" )
