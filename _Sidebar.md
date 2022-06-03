@@ -1,3 +1,4 @@
+0. Home
 1. About the project
 2. Specification
 3. Mining
