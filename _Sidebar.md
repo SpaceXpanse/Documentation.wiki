@@ -1,6 +1,6 @@
 0. [Home](https://github.com/SpaceXpanse/Documentation/wiki "Home")
 1. About the project
-2. Specification
+2. [Specification](https://github.com/SpaceXpanse/Documentation/wiki#Specification "Specification")
 3. Mining
 <ul>
   <li>Top level page
