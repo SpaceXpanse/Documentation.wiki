@@ -1,9 +1,7 @@
-Welcome to the SpaceXpanse and ROD Documentation wiki!
+# Welcome to the SpaceXpanse and ROD Documentation
 
-# Header
+## All the information will be placed in a meaningful structured way 
 
-## Header
+### This is work in progress (WIP)
 
-### Header
-
-[create an anchor](#anchors-in-markdown)
+[anchor](#anchor)
