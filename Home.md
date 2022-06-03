@@ -4,4 +4,6 @@
 
 ##### This is work in progress (WIP)
 
+[Specification](https://github.com/spacexpanse/rod-core-wallet/tree/master/doc/spacexpanse "Home")
+
 [anchor](#anchor)
