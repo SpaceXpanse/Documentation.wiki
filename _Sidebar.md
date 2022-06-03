@@ -1,4 +1,4 @@
-0. Home
+0. [Home](https://github.com/SpaceXpanse/Documentation/wiki "Home")
 1. About the project
 2. Specification
 3. Mining
