@@ -1,6 +1,6 @@
-1. 
-2. 
-3.
+1. About the project
+2. Specification
+3. Mining
 <ul>
   <li>Top level page
     <ul>
