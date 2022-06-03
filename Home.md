@@ -4,6 +4,6 @@
 
 ##### This is work in progress (WIP)
 
-(#Specification)
+[Specification](#Specification)
 
 [Link](https://github.com/spacexpanse/rod-core-wallet/tree/master/doc/spacexpanse "Specification" )
