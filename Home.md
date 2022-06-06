@@ -4,4 +4,4 @@
 
 ##### This is work in progress (WIP)
 
-[2.](#Specification) [Specification](https://github.com/spacexpanse/rod-core-wallet/tree/0.6.2/doc/spacexpanse "Specification" )
+[2.](#Specification) [Specification](https://github.com/spacexpanse/rod-core-wallet/tree/0.6.5/doc/spacexpanse "Specification" )
