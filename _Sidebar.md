@@ -1,7 +1,7 @@
 0. [Home](https://github.com/SpaceXpanse/Documentation/wiki "Home")
 1. About the project
 2. [Specification](https://github.com/SpaceXpanse/Documentation/wiki#Specification "Specification")
-3. Mining
+3. [How to mine RODs]()
 <ul>
   <li>Top level page
     <ul>
