@@ -1,6 +1,6 @@
 1. You can mine them SOLO against the SpaceXpanse ROD wallet
 
-In the beginning¹ it will be possible to mine them with CPU by using `generatetoaddress 100 YOURRODADDRESS 1000000000` in the wallet's console, where 100 is the number of blocks to be generated and 1000000000 is the number of iterations. You can also change the algo by adding sha256d at the end of it.
+In the beginning¹ it will be possible to mine them with CPU by using `generatetoaddress 100 YOURRODADDRESS 1000000000` in the wallet's console, where 100 is the number of blocks to be generated and 1000000000 is the number of iterations. You can also change the algo by adding `sha256d` at the end of it.
 
 You can mine ROD solo with the following miners:
 
