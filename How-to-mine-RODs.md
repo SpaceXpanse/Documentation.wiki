@@ -10,7 +10,7 @@ You can mine ROD solo with the following miners:
 
 You can mine ROD at pools with the following miners:
 
-[NVIDIA Win64 Miner](https://github.com/SpaceXpanse/ccminer/releases)
+[NVIDIA Win64 Miner](https://github.com/SpaceXpanse/ccminer/releases)  
 [AMD Win64 and Linux64 Miner](https://github.com/SpaceXpanse/sgminer/releases)
 
 ------------
