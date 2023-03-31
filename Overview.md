@@ -1,4 +1,4 @@
-SpaceXpanse Multiverse platform provides a convenient solution for developers to put their decentralized applications aka dapps up to 100% on the blockchain. The following materials can help you get started quickly.
+**SpaceXpanse Multiverse** platform provides a convenient solution for developers to put their decentralized applications aka dapps up to 100% on the blockchain. The following materials can help you get started quickly.
 
 The SpaceXpanse ROD blockchain is a decentralized data store. And there are 3 main components to a application or game.
 
@@ -77,5 +77,5 @@ Make certain that you've reviewed the tutorial on SQLite as that is probably the
 
 The next thing to do is to explore other documentation linked in the sidebar navigation. There's a wealth of information there and most is very easy to get through quickly.
 
-Developer Support
+### Developer Support
 If you have questions, visit the [SpaceXpanse Multiverse Discord channel](https://discord.gg/uPJdncgrBe). You can ask questions and get answers there.
