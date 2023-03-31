@@ -1,6 +1,6 @@
 **SpaceXpanse Multiverse** platform provides a convenient solution for developers to put their decentralized applications aka dapps up to 100% on the blockchain. The following materials can help you get started quickly.
 
-The SpaceXpanse ROD blockchain is a decentralized data store. And there are 3 main components to a application or game.
+The SpaceXpanse ROD blockchain is a decentralized data store. And there are 3 main components to an application or game.
 
 1. Daemon or headless part of ROD core wallet 
 2. Game state processor or GSP
