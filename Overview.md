@@ -21,7 +21,7 @@ If you're not familiar with what a blockchain is or how cryptocurrencies work, w
 Still, while blockchain is just a data store, SpaceXpanse Multiverse is much, much more than just that. It's a complete decentralized application platform. How and why that is will become apparent as you progress through the various tutorials and documents here and see how SpaceXpanse Multiverse enables decentralized metaverses.
 
 ## Step 1: spacexpansed
-Read and complete the [Step 1: spacexpansed tutorial here](https://github.com/xaya/xaya_tutorials/wiki/First-steps) before you do anything else. It will give you a high-level overview and understanding of important fundamentals that you must understand in order to progress with XAYA.
+Read and complete the [Step 1: spacexpansed tutorial here](https://github.com/SpaceXpanse/Documentation/wiki/First-steps) before you do anything else. It will give you a high-level overview and understanding of important fundamentals that you must understand in order to progress with XAYA.
 
 ## Step 2: The Game State Processor
 In the [Step 2: The Game State Processor tutorial here](https://github.com/SpaceXpanse/Documentation/wiki/The-Game-Processor) we learn about the SpaceXpanse Game State Processor (GSP) and its relationship to other components.
