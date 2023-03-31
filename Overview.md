@@ -70,12 +70,12 @@ The [Mover sample game in C# with Unity](https://github.com/SpaceXpanse/Document
 
 Both the Mover console and Mover Unity games are the exact same game, just as with Hello World above. You could easily write your own Mover game in Java, Ruby, Python, or any other modern programming language just by porting the code for the callbacks properly and then wiring up libspex as described in other documents.
 
-### Next...
+## Next...
 If you've completed the above steps, you're in a very good position to begin programming your own blockchain-based dapp/game.
 
 Make certain that you've reviewed the tutorial on SQLite as that is probably the best choice for you to create a game on the SpaceXpanse Multiverse platform.
 
 The next thing to do is to explore other documentation linked in the sidebar navigation. There's a wealth of information there and most is very easy to get through quickly.
 
-### Developer Support
+## Developer Support
 If you have questions, visit the [SpaceXpanse Multiverse Discord channel](https://discord.gg/uPJdncgrBe). You can ask questions and get answers there.
