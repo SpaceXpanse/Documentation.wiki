@@ -1,0 +1,7 @@
+A HELLOSPACEXPANSE MOVE:
+
+"{\"g\":{\"helloworld\":{\"m\":\"Yo! WAZZUP?!?\"}}}"
+
+THE SpaceXpanse-CLI COMMAND:
+
+spacexpanse-cli -rpcwallet=game.dat name_update "p/ALICE" "{\"g\":{\"helloworld\":{\"m\":\"Yo! WAZZUP?!?\"}}}"
