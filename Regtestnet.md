@@ -22,9 +22,9 @@ Note that the RPC port numbers differ for the various networks:
 
 As do the P2P ports:
 
-- Mainnet = 8394
-- Testnet = 18394
-- Regtestnet = 18495
+- Mainnet = 11999
+- Testnet = 18399
+- Regtestnet = 18499
 
 # Back Up  Your Wallets
 
