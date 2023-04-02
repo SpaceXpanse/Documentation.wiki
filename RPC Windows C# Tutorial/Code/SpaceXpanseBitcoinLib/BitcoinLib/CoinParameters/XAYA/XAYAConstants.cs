@@ -1,11 +1,11 @@
-﻿// Copyright (c) 2014 - 2016 George Kimionis
+// Copyright (c) 2014 - 2016 George Kimionis
 // See the accompanying file LICENSE for the Software License Aggrement
 
 using BitcoinLib.CoinParameters.Base;
 
-namespace BitcoinLib.CoinParameters.XAYA
+namespace BitcoinLib.CoinParameters.SpaceXpanse
 {
-    public static class XAYAConstants
+    public static class SpaceXpanseConstants
     {
         public sealed class Constants : CoinConstants<Constants>
         {

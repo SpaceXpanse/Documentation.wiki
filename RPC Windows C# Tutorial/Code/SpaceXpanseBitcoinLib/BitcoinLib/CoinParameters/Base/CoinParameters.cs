@@ -1,4 +1,4 @@
-﻿// Copyright (c) 2014 - 2016 George Kimionis
+// Copyright (c) 2014 - 2016 George Kimionis
 // See the accompanying file LICENSE for the Software License Aggrement
 
 using System;
@@ -15,7 +15,7 @@ using BitcoinLib.Services.Coins.Litecoin;
 using BitcoinLib.Services.Coins.Mogwaicoin;
 using BitcoinLib.Services.Coins.Sarcoin;
 using BitcoinLib.Services.Coins.Smartcash;
-using BitcoinLib.Services.Coins.XAYA;
+using BitcoinLib.Services.Coins.SpaceXpanse;
 
 namespace BitcoinLib.Services
 {
@@ -387,21 +387,21 @@ namespace BitcoinLib.Services
 
                 #endregion
 
-                #region XAYA
+                #region SpaceXpanse
 
-                else if (coinService is XAYAService)
+                else if (coinService is SpaceXpanseService)
                 {
                     if (!IgnoreConfigFiles)
                     {
-                        DaemonUrl = ConfigurationManager.AppSettings.Get("XAYA_DaemonUrl");
-                        DaemonUrlTestnet = ConfigurationManager.AppSettings.Get("XAYA_DaemonUrl_Testnet");
-                        RpcUsername = ConfigurationManager.AppSettings.Get("XAYA_RpcUsername");
-                        RpcPassword = ConfigurationManager.AppSettings.Get("XAYA_RpcPassword");
-                        WalletPassword = ConfigurationManager.AppSettings.Get("XAYA_WalletPassword");
+                        DaemonUrl = ConfigurationManager.AppSettings.Get("SpaceXpanse_DaemonUrl");
+                        DaemonUrlTestnet = ConfigurationManager.AppSettings.Get("SpaceXpanse_DaemonUrl_Testnet");
+                        RpcUsername = ConfigurationManager.AppSettings.Get("SpaceXpanse_RpcUsername");
+                        RpcPassword = ConfigurationManager.AppSettings.Get("SpaceXpanse_RpcPassword");
+                        WalletPassword = ConfigurationManager.AppSettings.Get("SpaceXpanse_WalletPassword");
                     }
 
                     CoinShortName = "CHI";
-                    CoinLongName = "XAYA";
+                    CoinLongName = "SpaceXpanse";
                     IsoCurrencyCode = "XCH";
 
                     TransactionSizeBytesContributedByEachInput = 148;

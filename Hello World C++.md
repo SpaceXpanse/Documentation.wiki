@@ -91,7 +91,7 @@ We're using the Google Flags library ([gflags](https://gflags.github.io/gflags/)
 Go ahead and create the variables listed above as shown below. You can copy and paste that into your helloworld.cpp file under the includes.
 
 ```c++
-DEFINE_string (spacexpanse_rpc_url, "http://127.0.0.1:8396", "");
+DEFINE_string (spacexpanse_rpc_url, "http://127.0.0.1:11998", "");
 DEFINE_int32 (game_rpc_port, 29050, "");
 DEFINE_int32 (enable_pruning, -1, "");
 DEFINE_string (storage_type, "memory", "");
@@ -178,9 +178,9 @@ switch (GetChain ())
 
 The `GetChain` method detects which chain we're on, i.e. mainnet, testnet, or [regtest](Regtestnet). We'll actually decide what chain we want to run on at runtime when we pass in a command line argument for `spacexpanse_rpc_url`. Here are some possibilities for mainnet, testnet, and regtest, respectively:
 
-- --spacexpanse_rpc_url="http://user:password@localhost:8396"
-- --spacexpanse_rpc_url="http://user:password@localhost:18396"
-- --spacexpanse_rpc_url="http://user:password@localhost:18493"
+- --spacexpanse_rpc_url="http://user:password@localhost:11998"
+- --spacexpanse_rpc_url="http://user:password@localhost:18398"
+- --spacexpanse_rpc_url="http://user:password@localhost:18498"
 
 With that decided, we set the `height` and `hashHex` values. 
 
@@ -645,27 +645,27 @@ The host should be the local host or 127.0.0.1.
 
 	http://user:password@127.0.0.1:port
 
-The port depends upon which chain we want to run. Recall from [Choose Which Chain to Run On](#Choose-Which-Chain-to-Run-On) that the port number for mainnet, testnet and regtest are 8396, 18396 and 18493, respectively. We're going to run on mainnet. 
+The port depends upon which chain we want to run. Recall from [Choose Which Chain to Run On](#Choose-Which-Chain-to-Run-On) that the port number for mainnet, testnet and regtest are 11998, 18398 and 18498, respectively. We're going to run on mainnet. 
 
-	http://user:password@127.0.0.1:8396
+	http://user:password@127.0.0.1:11998
 
 That completes our RPC URL. 
 
 So far to run hello, we have:
 
-	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:8396"
+	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11998"
 
 We set our game RPC port to 29050. This could be any free port and is completely arbitrary. This is our command so far. 
 
-	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:8396" --game_rpc_port=29050 
+	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11998" --game_rpc_port=29050 
 
 Hello World is very simple and doesn't require a database, so we set storage to "memory".
 
-	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:8396" --game_rpc_port=29050 --storage_type=memory 
+	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11998" --game_rpc_port=29050 --storage_type=memory 
 
 We don't need to set a data directory if we're not using SQLite or lmdb, but let's just set one anyways.
 
-	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:8396" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
+	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11998" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
 
 Our options/flags to run hello are complete. 
 
@@ -679,11 +679,11 @@ This is the network that you would use for development. It is here for informati
 
 Running on the regtest chain will look like this:
 
-	./hello --spacexpanse_rpc_url="http://user:password@localhost:18493" --game_rpc_port=29050  --storage_type=memory --datadir=/tmp/spacexpansegame
+	./hello --spacexpanse_rpc_url="http://user:password@localhost:18498" --game_rpc_port=29050  --storage_type=memory --datadir=/tmp/spacexpansegame
 
 Or on Windows like this:
 
-	hello.exe --spacexpanse_rpc_url="http://user:password@localhost:18493" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
+	hello.exe --spacexpanse_rpc_url="http://user:password@localhost:18498" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
 
 ### Mainnet
 
@@ -691,11 +691,11 @@ Real games run on mainnet. You should use this to see actual, real-world results
 
 Running on mainnet will look like this (these are the options we created above):
 
-	./hello --spacexpanse_rpc_url="http://user:password@localhost:8396" --game_rpc_port=29050  --storage_type=memory --datadir=/tmp/spacexpansegame
+	./hello --spacexpanse_rpc_url="http://user:password@localhost:11998" --game_rpc_port=29050  --storage_type=memory --datadir=/tmp/spacexpansegame
 
 Or on Windows like this:
 
-	hello.exe --spacexpanse_rpc_url="http://user:password@localhost:8396" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
+	hello.exe --spacexpanse_rpc_url="http://user:password@localhost:11998" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
 
 ### Real-world Hello World
 

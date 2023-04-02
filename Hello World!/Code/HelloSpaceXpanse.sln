@@ -1,4 +1,4 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 15
 VisualStudioVersion = 15.0.27004.2008
@@ -7,7 +7,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelloXaya", "HelloXaya\Hell
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BitcoinLib", "BitcoinLib\BitcoinLib\BitcoinLib.csproj", "{FB99EBBF-8BBE-4E89-BDFA-5BBDBE08A8F3}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XAYAWrapper", "XAYAWrapper\XAYAWrapper\XAYAWrapper.csproj", "{DC524F9E-444A-4A16-8BE9-CDCFCD5AAC67}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceXpanseWrapper", "SpaceXpanseWrapper\SpaceXpanseWrapper\SpaceXpanseWrapper.csproj", "{DC524F9E-444A-4A16-8BE9-CDCFCD5AAC67}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

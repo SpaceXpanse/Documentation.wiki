@@ -21,7 +21,7 @@ If you're not familiar with what a blockchain is or how cryptocurrencies work, w
 Still, while blockchain is just a data store, SpaceXpanse Multiverse is much, much more than just that. It's a complete decentralized application platform. How and why that is will become apparent as you progress through the various tutorials and documents here and see how SpaceXpanse Multiverse enables decentralized metaverses.
 
 ## Step 1: spacexpansed
-Read and complete the [Step 1: spacexpansed tutorial here](https://github.com/SpaceXpanse/Documentation/wiki/First-steps) before you do anything else. It will give you a high-level overview and understanding of important fundamentals that you must understand in order to progress with XAYA.
+Read and complete the [Step 1: spacexpansed tutorial here](https://github.com/SpaceXpanse/Documentation/wiki/First-steps) before you do anything else. It will give you a high-level overview and understanding of important fundamentals that you must understand in order to progress with SpaceXpanse.
 
 ## Step 2: The Game State Processor
 In the [Step 2: The Game State Processor tutorial here](https://github.com/SpaceXpanse/Documentation/wiki/The-Game-Processor) we learn about the SpaceXpanse Game State Processor (GSP) and its relationship to other components.
@@ -47,7 +47,7 @@ Hello World is a simple SpaceXpanse game that you can build. Once you've finishe
 
 [Hello World in C++](https://github.com/SpaceXpanse/Documentation/wiki/Hello-World-C--) is a long, thorough tutorial where you code every line and where every line is explained in detail.
 
-[Hello World in C#](https://github.com/SpaceXpanse/Documentation/wiki/Hello-World!) is a quicker tutorial that focuses on the bare basics of the XAYA platform. Pre-compiled binaries for libspex are included with the sample solution so you can run it immediately, set break points, and dive straight into the code. The tutorial itself includes videos and walks you through all the most important aspects of building a game on the XAYA platform without getting into too much nitty-gritty details. For those details, the code is extensively commented, and you can study those on your own.
+[Hello World in C#](https://github.com/SpaceXpanse/Documentation/wiki/Hello-World!) is a quicker tutorial that focuses on the bare basics of the SpaceXpanse platform. Pre-compiled binaries for libspex are included with the sample solution so you can run it immediately, set break points, and dive straight into the code. The tutorial itself includes videos and walks you through all the most important aspects of building a game on the SpaceXpanse platform without getting into too much nitty-gritty details. For those details, the code is extensively commented, and you can study those on your own.
 
 [Hello World! with SQLite](https://github.com/SpaceXpanse/Documentation/wiki/Hello-World-with-SQLite) is a C++ console application tutorial that shows you how to use spacexpanse::SQLiteGame. Before you start on your own game, you should read this. SQLiteGame makes developing your blockchain game far easier than using a CachingGame. Further, you can build MASSIVE game worlds with SQLiteGame. This is most likely how you will choose to make your game.
 

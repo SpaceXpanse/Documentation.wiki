@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ClassDiagram MajorVersion="1" MinorVersion="1">
   <Class Name="BitcoinLib.Auxiliary.Encoders.ASCIIEncoder" Collapsed="true">
     <Position X="0.5" Y="1.75" Width="1.5" />
@@ -71,11 +71,11 @@
       <FileName>BitcoinLib\CoinParameters\Bitcoin\BitcoinConstants.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="BitcoinLib.CoinParameters.Bitcoin.XAYAConstants" Collapsed="true">
+  <Class Name="BitcoinLib.CoinParameters.Bitcoin.SpaceXpanseConstants" Collapsed="true">
     <Position X="35.5" Y="8.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
-      <FileName>BitcoinLib\CoinParameters\XAYA\XAYAConstants.cs</FileName>
+      <FileName>BitcoinLib\CoinParameters\SpaceXpanse\SpaceXpanseConstants.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="BitcoinLib.CoinParameters.Dallar.DallarConstants" Collapsed="true">
@@ -572,7 +572,7 @@
       <FileName>BitcoinLib\RPC\RequestResponse\JsonRpcResponse.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="BitcoinLib.Services.Coins.Bitcoin.XAYAService" Collapsed="true">
+  <Class Name="BitcoinLib.Services.Coins.Bitcoin.SpaceXpanseService" Collapsed="true">
     <Position X="21.75" Y="10.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAA=</HashCode>
@@ -584,7 +584,7 @@
     <Position X="3.75" Y="10.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAA=</HashCode>
-      <FileName>BitcoinLib\Services\Coins\XAYA\XAYAService.cs</FileName>
+      <FileName>BitcoinLib\Services\Coins\SpaceXpanse\SpaceXpanseService.cs</FileName>
     </TypeIdentifier>
     <Lollipop Position="0.2" />
   </Class>
@@ -680,11 +680,11 @@
       <FileName>BitcoinLib\CoinParameters\Bitcoin\IBitcoinConstants.cs</FileName>
     </TypeIdentifier>
   </Interface>
-  <Interface Name="BitcoinLib.CoinParameters.Bitcoin.IXAYAConstants" Collapsed="true">
+  <Interface Name="BitcoinLib.CoinParameters.Bitcoin.ISpaceXpanseConstants" Collapsed="true">
     <Position X="14.5" Y="2.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAA=</HashCode>
-      <FileName>BitcoinLib\CoinParameters\XAYA\IXAYAConstants.cs</FileName>
+      <FileName>BitcoinLib\CoinParameters\SpaceXpanse\ISpaceXpanseConstants.cs</FileName>
     </TypeIdentifier>
   </Interface>
   <Interface Name="BitcoinLib.CoinParameters.Dallar.IDallarConstants" Collapsed="true">
@@ -757,11 +757,11 @@
       <FileName>BitcoinLib\Services\Coins\Bitcoin\IBitcoinService.cs</FileName>
     </TypeIdentifier>
   </Interface>
-  <Interface Name="BitcoinLib.Services.Coins.Bitcoin.IXAYAService" Collapsed="true">
+  <Interface Name="BitcoinLib.Services.Coins.Bitcoin.ISpaceXpanseService" Collapsed="true">
     <Position X="11.5" Y="3.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
-      <FileName>BitcoinLib\Services\Coins\XAYA\IXAYAService.cs</FileName>
+      <FileName>BitcoinLib\Services\Coins\SpaceXpanse\ISpaceXpanseService.cs</FileName>
     </TypeIdentifier>
   </Interface>
   <Interface Name="BitcoinLib.Services.Coins.Cryptocoin.ICryptocoinService" Collapsed="true">

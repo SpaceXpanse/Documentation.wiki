@@ -1,4 +1,4 @@
-﻿// Copyright (c) 2014 - 2016 George Kimionis
+// Copyright (c) 2014 - 2016 George Kimionis
 // See the accompanying file LICENSE for the Software License Aggrement
 
 using System.Collections.Generic;
@@ -154,10 +154,10 @@ namespace BitcoinLib.Services.RpcServices.RpcService
         #endregion
 
 
-        #region XAYA
+        #region SpaceXpanse
 
         /// <summary>
-        /// XAYA: Updates the value for a name. 
+        /// SpaceXpanse: Updates the value for a name. 
         /// </summary>
         /// <param name="name">The name to update. Must contain the namespace as well.</param>
         /// <param name="value">The values to update formatted as JSON.</param>
@@ -166,22 +166,22 @@ namespace BitcoinLib.Services.RpcServices.RpcService
         string NameUpdate(string name, string value, object parameters);
 
         /// <summary>
-        /// XAYA: This gets all the names contained in a wallet. It includes names that were in the wallet in the past, but are no longer in there. Those are marked with ismine=false. 
+        /// SpaceXpanse: This gets all the names contained in a wallet. It includes names that were in the wallet in the past, but are no longer in there. Those are marked with ismine=false. 
         /// </summary>
         /// <returns>Returns a List of GetNameListResponse objects. </returns>
         List<GetNameListResponse> GetNameList();
 
         /// <summary>
-        /// XAYA: Registers a name on the XAYA blockchain. 
+        /// SpaceXpanse: Registers a name on the SpaceXpanse blockchain. 
         /// </summary>
         /// <param name="name">The name to register. It must include the namespace, e.g. "p/".</param>
         /// <param name="value">The value must be valid JSON, e.g. "{}". </param>
         /// <param name="parameters">Any parameters to send. This can be a new/null object.</param>
-        /// <returns>A XAYA txid is returned if the registration succeeds. Otherwise, "Failed." is returned.</returns>
+        /// <returns>A SpaceXpanse txid is returned if the registration succeeds. Otherwise, "Failed." is returned.</returns>
         string RegisterName(string name, string value, object parameters);
 
         /// <summary>
-        /// XAYA: Checks to see if a name exists. Text fields show "Does not exist." if the name does not exist, numeric fields return -1 if it does not exist, and boolean fileds return false if the name does not exist. Otherwise, regular data is returned.
+        /// SpaceXpanse: Checks to see if a name exists. Text fields show "Does not exist." if the name does not exist, numeric fields return -1 if it does not exist, and boolean fileds return false if the name does not exist. Otherwise, regular data is returned.
         /// </summary>
         /// <param name="name">The name to check. It must be a valid name and include the namespace, e.g. "p/".</param>
         /// <returns>Returns a GetShowNameResponse object. Text fields show "Does not exist." if the name does not exist, numeric fields return -1 if it does not exist, and boolean fileds return false if the name does not exist. Otherwise, regular data is returned.</returns>   

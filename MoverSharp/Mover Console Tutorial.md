@@ -16,7 +16,7 @@ Normally the front end subscribes and listens to the GSP using the RPC `waitforc
 
 Note: The front end and GSP run in separate processes on different threads.
 
-The front end and GSP each use a TCP port for RPC commands. The GSP communicates to the front end through one port (port 8900), and the front end communicates with the daemon through another port (port 8396), e.g.:
+The front end and GSP each use a TCP port for RPC commands. The GSP communicates to the front end through one port (port 8900), and the front end communicates with the daemon through another port (port 11998), e.g.:
 
 	GSP <–port 1–> Front end <–port 2–> Daemon
 
@@ -174,7 +174,7 @@ We'll need a few variables to connect to the wrapper.
         static string dPath = AppDomain.CurrentDomain.BaseDirectory;
         static int chainType = 0;
         static string storageType = "memory";
-        static string FLAGS_spacexpanse_rpc_url = "spacexpansegametest:spacexpansegametest@127.0.0.1:8396";
+        static string FLAGS_spacexpanse_rpc_url = "spacexpansegametest:spacexpansegametest@127.0.0.1:11998";
         static string host_s = "http://127.0.0.1";
         static string gamehostport_s = "8900";
 
@@ -203,9 +203,9 @@ For this example we are using memory for storage. In larger games this may not b
 
 	static string storageType = "memory";
 
-The SpaceXpanse daemon runs on port 8396 and we&#39;ll be connecting over the local loopback. Our username and password in this example are both &quot;spacexpansegametest&quot;. **You&#39;ll need to configure this for yourself to run the example.**
+The SpaceXpanse daemon runs on port 11998 and we&#39;ll be connecting over the local loopback. Our username and password in this example are both &quot;spacexpansegametest&quot;. **You&#39;ll need to configure this for yourself to run the example.**
 
-	static string FLAGS_spacexpanse_rpc_url = "spacexpansegametest:spacexpansegametest@127.0.0.1:8396";
+	static string FLAGS_spacexpanse_rpc_url = "spacexpansegametest:spacexpansegametest@127.0.0.1:11998";
 
 While it's possible to connect to a wallet running on another machine, for `host_s` this should most likely be the local loopback, i.e. 127.0.0.1. 
 
@@ -215,7 +215,7 @@ These configuration parameters will depend on how you are running spacexpansed. 
 
 	rpcuser=spacexpansegametest
 	rpcpassword=spacexpansegametest
-	rpcport=8396
+	rpcport=11998
 	server=1
 	zmqpubhashtx=tcp://127.0.0.1:28332
 	zmqpubhashblock=tcp://127.0.0.1:28332

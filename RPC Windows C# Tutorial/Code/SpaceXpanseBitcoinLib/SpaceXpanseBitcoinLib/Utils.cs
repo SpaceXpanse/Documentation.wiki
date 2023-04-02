@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -6,27 +6,27 @@ using System.Threading.Tasks;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 
-namespace XAYABitcoinLib
+namespace SpaceXpanseBitcoinLib
 {
     public static class Utils
     {
         /// <summary>
-        /// XAYA: Returns whether or not a name is valid.
+        /// SpaceXpanse: Returns whether or not a name is valid.
         /// </summary>
         /// <param name="name">The name including the namespace.</param>
-        /// <param name="XAYAnamespace">Optional. The namespace to check in, e.g. "p/" for a player name or for a game name, "g/".</param>
+        /// <param name="SpaceXpansenamespace">Optional. The namespace to check in, e.g. "p/" for a player name or for a game name, "g/".</param>
         /// <returns>True if the name is valid. False if the name is not valid.</returns>
-        public static bool IsValidName(string name, string XAYAnamespace = "p/")
+        public static bool IsValidName(string name, string SpaceXpansenamespace = "p/")
         {
             bool result = false;
-            if (XAYAnamespace.Length != 2 && !XAYAnamespace.EndsWith("/"))
+            if (SpaceXpansenamespace.Length != 2 && !SpaceXpansenamespace.EndsWith("/"))
             {
                 // All namespaces must be 1 character and 1 "/".
                 // Namespaces must use a lower case a-z character. We're not checking for that here though.
                 return false;
             }
 
-            if (name.StartsWith(XAYAnamespace) && name.Length >= 3 && name.Length < 255)
+            if (name.StartsWith(SpaceXpansenamespace) && name.Length >= 3 && name.Length < 255)
             {
                 // If the above tests pass, then we have a valid name.
                 // Should check on the maximum length though...
@@ -38,7 +38,7 @@ namespace XAYABitcoinLib
 
 
         /// <summary>
-        /// XAYA: Returns whether or not a string is valid JSON. 
+        /// SpaceXpanse: Returns whether or not a string is valid JSON. 
         /// From https://stackoverflow.com/questions/14977848/how-to-make-sure-that-string-is-valid-json-using-json-net
         /// </summary>
         /// <param name="strInput">The string to check.</param>

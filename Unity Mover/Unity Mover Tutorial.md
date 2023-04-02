@@ -204,7 +204,7 @@ The constructor's signature is:
 		BackwardCallback backCal)
 
 - dataPath: The path to the libspex DLL and its dependencies, i.e. the "SpaceXpanseStateProcessor" folder
-- host_s: The URL to connect to, e.g. http://user:password@127.0.0.1:8396
+- host_s: The URL to connect to, e.g. http://user:password@127.0.0.1:11998
 - gamehostport_s: This is 8900
 - result: A string that tells you if the wrapper initialised ok or an error message
 - inCal: The InitialCallback callback that you've written
@@ -236,7 +236,7 @@ The Connect signature is:
 		string glogsPath)
 
 - dataPath: Unused. You can use this to modify the wrapper if you wish
-- FLAGS_spacexpanse_rpc_url: The URL to connect to, e.g. http://user:password@127.0.0.1:8396
+- FLAGS_spacexpanse_rpc_url: The URL to connect to, e.g. http://user:password@127.0.0.1:11998
 - gamehostport_s: 8900
 - chain_s: This is the network to use: MAIN, TESTNET, or REGTEST
 - storage_s: One of "sqlite", "lmdb", or "memory"
@@ -341,7 +341,7 @@ The `FillSettingsFromPlayerPrefs` method sets connection member variables from t
     void FillSettingsFromPlayerPrefs()
     {
         host_s = PlayerPrefs.GetString("host", "http://127.0.0.1");
-        hostport_s = PlayerPrefs.GetString("hostport", "8396");
+        hostport_s = PlayerPrefs.GetString("hostport", "11998");
         gamehostport_s = PlayerPrefs.GetString("tcpport", "8900");
         rpcuser_s = PlayerPrefs.GetString("rpcuser", "spacexpansegametest");
         rpcpassword_s = PlayerPrefs.GetString("rpcpassword", "spacexpansegametest");

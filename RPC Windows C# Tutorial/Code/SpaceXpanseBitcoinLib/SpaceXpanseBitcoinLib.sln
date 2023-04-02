@@ -1,9 +1,9 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 15
 VisualStudioVersion = 15.0.27004.2008
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XAYABitcoinLib", "XAYABitcoinLib\XAYABitcoinLib.csproj", "{7D9B2398-0E10-4852-ABD7-AB83B9750AE8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceXpanseBitcoinLib", "SpaceXpanseBitcoinLib\SpaceXpanseBitcoinLib.csproj", "{7D9B2398-0E10-4852-ABD7-AB83B9750AE8}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BitcoinLib", "BitcoinLib\BitcoinLib.csproj", "{C48EC722-BB6D-47D5-8703-AA2334D197AC}"
 EndProject

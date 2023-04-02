@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -67,8 +67,8 @@
     <Compile Include="BitcoinLib\CoinParameters\Mogwaicoin\MogwaicoinConstants.cs" />
     <Compile Include="BitcoinLib\CoinParameters\Smartcash\ISmartcashConstants.cs" />
     <Compile Include="BitcoinLib\CoinParameters\Smartcash\SmartcashConstants.cs" />
-    <Compile Include="BitcoinLib\CoinParameters\XAYA\IXAYAConstants.cs" />
-    <Compile Include="BitcoinLib\CoinParameters\XAYA\XAYAConstants.cs" />
+    <Compile Include="BitcoinLib\CoinParameters\SpaceXpanse\ISpaceXpanseConstants.cs" />
+    <Compile Include="BitcoinLib\CoinParameters\SpaceXpanse\SpaceXpanseConstants.cs" />
     <Compile Include="BitcoinLib\ExceptionHandling\RawTransactions\RawTransactionExcessiveFeeException.cs" />
     <Compile Include="BitcoinLib\ExceptionHandling\RawTransactions\RawTransactionInvalidAmountException.cs" />
     <Compile Include="BitcoinLib\ExceptionHandling\RpcExtenderService\GetAddressBalanceException.cs" />
@@ -146,8 +146,8 @@
     <Compile Include="BitcoinLib\Services\Coins\Sarcoin\SarcoinService.cs" />
     <Compile Include="BitcoinLib\Services\Coins\Smartcash\ISmartcashService.cs" />
     <Compile Include="BitcoinLib\Services\Coins\Smartcash\SmartcashService.cs" />
-    <Compile Include="BitcoinLib\Services\Coins\XAYA\IXAYAService.cs" />
-    <Compile Include="BitcoinLib\Services\Coins\XAYA\XAYAService.cs" />
+    <Compile Include="BitcoinLib\Services\Coins\SpaceXpanse\ISpaceXpanseService.cs" />
+    <Compile Include="BitcoinLib\Services\Coins\SpaceXpanse\SpaceXpanseService.cs" />
     <Compile Include="BitcoinLib\Services\RpcServices\RpcExtenderService\IRpcExtenderService.cs" />
     <Compile Include="BitcoinLib\Services\RpcServices\RpcExtenderService\RpcExtenderService.cs" />
     <Compile Include="BitcoinLib\Services\RpcServices\RpcService\IRpcService.cs" />
@@ -189,9 +189,9 @@
     <None Include="BitcoinLib\CoinParameters\Smartcash.meta" />
     <None Include="BitcoinLib\CoinParameters\Smartcash\ISmartcashConstants.cs.meta" />
     <None Include="BitcoinLib\CoinParameters\Smartcash\SmartcashConstants.cs.meta" />
-    <None Include="BitcoinLib\CoinParameters\XAYA.meta" />
-    <None Include="BitcoinLib\CoinParameters\XAYA\IXAYAConstants.cs.meta" />
-    <None Include="BitcoinLib\CoinParameters\XAYA\XAYAConstants.cs.meta" />
+    <None Include="BitcoinLib\CoinParameters\SpaceXpanse.meta" />
+    <None Include="BitcoinLib\CoinParameters\SpaceXpanse\ISpaceXpanseConstants.cs.meta" />
+    <None Include="BitcoinLib\CoinParameters\SpaceXpanse\SpaceXpanseConstants.cs.meta" />
     <None Include="BitcoinLib\ExceptionHandling.meta" />
     <None Include="BitcoinLib\ExceptionHandling\RawTransactions.meta" />
     <None Include="BitcoinLib\ExceptionHandling\RawTransactions\RawTransactionExcessiveFeeException.cs.meta" />
@@ -297,9 +297,9 @@
     <None Include="BitcoinLib\Services\Coins\Smartcash.meta" />
     <None Include="BitcoinLib\Services\Coins\Smartcash\ISmartcashService.cs.meta" />
     <None Include="BitcoinLib\Services\Coins\Smartcash\SmartcashService.cs.meta" />
-    <None Include="BitcoinLib\Services\Coins\XAYA.meta" />
-    <None Include="BitcoinLib\Services\Coins\XAYA\IXAYAService.cs.meta" />
-    <None Include="BitcoinLib\Services\Coins\XAYA\XAYAService.cs.meta" />
+    <None Include="BitcoinLib\Services\Coins\SpaceXpanse.meta" />
+    <None Include="BitcoinLib\Services\Coins\SpaceXpanse\ISpaceXpanseService.cs.meta" />
+    <None Include="BitcoinLib\Services\Coins\SpaceXpanse\SpaceXpanseService.cs.meta" />
     <None Include="BitcoinLib\Services\RpcServices.meta" />
     <None Include="BitcoinLib\Services\RpcServices\RpcExtenderService.meta" />
     <None Include="BitcoinLib\Services\RpcServices\RpcExtenderService\IRpcExtenderService.cs.meta" />

@@ -1,4 +1,4 @@
-﻿namespace HelloXaya
+namespace HelloXaya
 {
     partial class HelloXaya
     {
@@ -122,7 +122,7 @@
             this.txtPort.Name = "txtPort";
             this.txtPort.Size = new System.Drawing.Size(202, 20);
             this.txtPort.TabIndex = 8;
-            this.txtPort.Text = "8396";
+            this.txtPort.Text = "11998";
             this.txtPort.TextChanged += new System.EventHandler(this.txtPort_TextChanged);
             // 
             // txtHost
@@ -140,7 +140,7 @@
             this.btnLaunchWrapper.Name = "btnLaunchWrapper";
             this.btnLaunchWrapper.Size = new System.Drawing.Size(468, 23);
             this.btnLaunchWrapper.TabIndex = 9;
-            this.btnLaunchWrapper.Text = "Launch and Connect to XAYAWrapper";
+            this.btnLaunchWrapper.Text = "Launch and Connect to SpaceXpanseWrapper";
             this.btnLaunchWrapper.UseVisualStyleBackColor = true;
             this.btnLaunchWrapper.Click += new System.EventHandler(this.btnLaunchWrapper_Click);
             // 
@@ -235,7 +235,7 @@
             this.gbx1.Size = new System.Drawing.Size(486, 96);
             this.gbx1.TabIndex = 19;
             this.gbx1.TabStop = false;
-            this.gbx1.Text = "1) Collect data for the XAYA RPC URL";
+            this.gbx1.Text = "1) Collect data for the SpaceXpanse RPC URL";
             // 
             // gbx2
             // 
@@ -268,7 +268,7 @@
             this.gbx3.Size = new System.Drawing.Size(483, 337);
             this.gbx3.TabIndex = 21;
             this.gbx3.TabStop = false;
-            this.gbx3.Text = "3) Launch and connect to XAYAWrapper. If xayaService is started, you can say hell" +
+            this.gbx3.Text = "3) Launch and connect to SpaceXpanseWrapper. If xayaService is started, you can say hell" +
     "o.";
             // 
             // HelloXaya

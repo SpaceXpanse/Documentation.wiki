@@ -40,7 +40,7 @@ Open a command prompt or terminal and navigate to the wallet folder.
 
 Run the following command:
 
-	spacexpansed -rpcport=8396 -rpcuser=user -rpcpassword=password
+	spacexpansed -rpcport=11998 -rpcuser=user -rpcpassword=password
 
 The blockchain will begin synchronising (downloading) the blockchain. This can take some time and largely depends on your computer and network connection. 
 
@@ -62,7 +62,7 @@ Your first task is to check the network by confirming you are connected to other
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:11998/
 
 **NOTE:** With both spacexpanse-cli and curl you will need to ensure that you've properly escaped anything that requires it. Also, mind which quotes you use (' vs "), depending on your platform.
 
@@ -118,7 +118,7 @@ Next, lets check how far we are with syncing. Type in the following command.
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:11998/
 
 You'll get a result similar to this:
 
@@ -180,7 +180,7 @@ You'll need some ROD for some commands, but you'll need a ROD address first. ROD
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnewaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnewaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:11998/
 
 The daemon will return a single ROD address. It will look similar to the following.
 
@@ -253,7 +253,7 @@ In your command prompt, issue a command like this where "\<my name\>" is your ch
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{"p/<my name>"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{"p/<my name>"}] }' -H 'content-type: text/plain;' http://127.0.0.1:11998/
 
 <!-- check that curl -->
 
@@ -273,7 +273,7 @@ Now that you have your first name, let's see if it's in the blockchain. Try the 
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_pending", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_pending", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:11998/
 
 If it returns a result, your name hasn't been mined into the blockchain yet. Wait a minute then try again. 
 
@@ -285,7 +285,7 @@ You can find all the names you own in your wallet. Try the following command:
 
 Or with curl:
 
-	curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_list", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_list", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:11998/
 
 That returns a list of all your names. 
 
@@ -299,7 +299,7 @@ Try running the following command with the name you registered above.
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": ["p/<my name>", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": ["p/<my name>", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:11998/
 
 Congratulations! You just made a move in the "Hello World!" game! In a later tutorial you'll be able to see your move along with everyone else's moves and we'll explain the JSON object that is required for values on the chain.
 
@@ -313,7 +313,7 @@ Now you or anyone in the world can lookup your name on the spacexpanse blockchai
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_show", "params": ["p/<my name>"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_show", "params": ["p/<my name>"] }' -H 'content-type: text/plain;' http://127.0.0.1:11998/
 
 you should see some information about your name along with the value you set for it.
 

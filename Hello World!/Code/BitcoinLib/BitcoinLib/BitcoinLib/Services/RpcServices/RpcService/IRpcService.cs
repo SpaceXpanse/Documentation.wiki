@@ -1,4 +1,4 @@
-﻿// Copyright (c) 2014 - 2016 George Kimionis
+// Copyright (c) 2014 - 2016 George Kimionis
 // See the accompanying file LICENSE for the Software License Aggrement
 
 using System.Collections.Generic;
@@ -145,7 +145,7 @@ namespace BitcoinLib.Services.RpcServices.RpcService
 
         #endregion
 
-        #region XAYA
+        #region SpaceXpanse
 
          string NameUpdate(string name, string value, object parameters);
          List<GetNameListResponse> GetNameList();

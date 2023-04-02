@@ -1,4 +1,4 @@
-﻿namespace XAYABitcoinLib
+namespace SpaceXpanseBitcoinLib
 {
     partial class Form1
     {

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -10,7 +10,7 @@ using System.Windows.Forms;
 using System.Runtime.InteropServices;
 using System.IO;
 using XayaGame;
-using XAYAWrapper;
+using SpaceXpanseWrapper;
 using BitcoinLib;
 using BitcoinLib.Responses;
 using System.Threading;
@@ -23,7 +23,7 @@ namespace HelloXaya
     {
         // We'll use some member variables. Some must be at the member (or field) level. 
         XayaWrapper wrapper;
-        BitcoinLib.Services.Coins.XAYA.IXAYAService xayaService;
+        BitcoinLib.Services.Coins.SpaceXpanse.ISpaceXpanseService xayaService;
         // Some don't necessarily need to be members. 
         string dataPath = AppDomain.CurrentDomain.BaseDirectory.TrimEnd('\\');
         string FLAGS_xaya_rpc_url = string.Empty;
@@ -140,7 +140,7 @@ namespace HelloXaya
             // Nothing to do here. Included for you to play with if you wish. 
         }
 
-        // This BackgroundWorker thread is for launching XAYAWrapper
+        // This BackgroundWorker thread is for launching SpaceXpanseWrapper
         private void LaunchWorker_DoWork(object sender, DoWorkEventArgs e)
         {
             // Clean up the log files from the last session. This is from glog in libxayagame.
@@ -154,7 +154,7 @@ namespace HelloXaya
                 }
             }
 
-            // Set the URL for libxayagame/XAYAWrapper RPC calls.
+            // Set the URL for libxayagame/SpaceXpanseWrapper RPC calls.
             FLAGS_xaya_rpc_url = Properties.Settings.Default.Username + ":" + Properties.Settings.Default.Password + "@" + Properties.Settings.Default.Host + ":" + Properties.Settings.Default.Port; // URL constructed as "user:pass@host:port".
 
             // Get a guaranteed free port. 
@@ -306,7 +306,7 @@ namespace HelloXaya
         {
             if (Properties.Settings.Default.Username.Length > 0 && Properties.Settings.Default.Password.Length > 0)
             {
-            xayaService = new BitcoinLib.Services.Coins.XAYA.XAYAService("http://localhost:8396/wallet/game.dat",
+            xayaService = new BitcoinLib.Services.Coins.SpaceXpanse.SpaceXpanseService("http://localhost:11998/wallet/game.dat",
                 Properties.Settings.Default.Username,
                 Properties.Settings.Default.Password,
                 "",

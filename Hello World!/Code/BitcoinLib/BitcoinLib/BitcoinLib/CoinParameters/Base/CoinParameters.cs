@@ -1,4 +1,4 @@
-﻿// Copyright (c) 2014 - 2016 George Kimionis
+// Copyright (c) 2014 - 2016 George Kimionis
 // See the accompanying file LICENSE for the Software License Aggrement
 #define UNITY
 
@@ -18,7 +18,7 @@ using BitcoinLib.Services.Coins.Litecoin;
 using BitcoinLib.Services.Coins.Mogwaicoin;
 using BitcoinLib.Services.Coins.Sarcoin;
 using BitcoinLib.Services.Coins.Smartcash;
-using BitcoinLib.Services.Coins.XAYA;
+using BitcoinLib.Services.Coins.SpaceXpanse;
 
 namespace BitcoinLib.Services
 {
@@ -113,8 +113,8 @@ namespace BitcoinLib.Services
                 }
 
 #endregion
-#region XAYA
-                else if (coinService is XAYAService)
+#region SpaceXpanse
+                else if (coinService is SpaceXpanseService)
                 {
                     if (!IgnoreConfigFiles)
                     {
@@ -128,7 +128,7 @@ namespace BitcoinLib.Services
                     }
 
                     CoinShortName = "CHI";
-                    CoinLongName = "XAYA";
+                    CoinLongName = "SpaceXpanse";
                     IsoCurrencyCode = "CHI";
 
                     TransactionSizeBytesContributedByEachInput = 148;

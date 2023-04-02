@@ -1,10 +1,10 @@
-﻿using BitcoinLib.Services.Coins.XAYA;
+using BitcoinLib.Services.Coins.SpaceXpanse;
 using System;
 using System.IO;
 using System.Runtime.InteropServices;
 using System.Threading;
 
-namespace XAYAWrapper
+namespace SpaceXpanseWrapper
 {
     static class NativeMethods
     {
@@ -57,7 +57,7 @@ namespace XAYAWrapper
         [UnmanagedFunctionPointer(CallingConvention.StdCall)]
         private delegate int CSharp_ConnectToTheDaemon(string gameId, string XayaRpcUrl, int GameRpcPort, int EnablePruning, int chain, string storageType, string dataDirectory, string glogName, string glogDataDir);
 
-        public IXAYAService xayaGameService;
+        public ISpaceXpanseService xayaGameService;
 
 
         public XayaWrapper(string dataPath, string host_s, string gamehostport_s,  ref string result, InitialCallback inCal, ForwardCallback forCal, BackwardCallback backCal)
@@ -113,7 +113,7 @@ namespace XAYAWrapper
             backwardsCallback = new BackwardCallback(backCal);
             SetBackwardCallback(backwardsCallback);
            
-            xayaGameService = new XAYAService(host_s + ":" + gamehostport_s, "","","");
+            xayaGameService = new SpaceXpanseService(host_s + ":" + gamehostport_s, "","","");
             IsConnected = true;
             result = "Wrapper Initialised";
         }

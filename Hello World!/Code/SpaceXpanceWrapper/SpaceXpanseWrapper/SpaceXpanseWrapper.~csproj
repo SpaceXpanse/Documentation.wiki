@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -7,8 +7,8 @@
     <ProjectGuid>{DC524F9E-444A-4A16-8BE9-CDCFCD5AAC67}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>XAYAWrapper</RootNamespace>
-    <AssemblyName>XAYAWrapper</AssemblyName>
+    <RootNamespace>SpaceXpanseWrapper</RootNamespace>
+    <AssemblyName>SpaceXpanseWrapper</AssemblyName>
     <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <Deterministic>true</Deterministic>
@@ -38,7 +38,7 @@
     <Reference Include="netstandard, Version=2.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51" />
     <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\XAYAUnity\Assets\JsonDotNet\Assemblies\Windows\Newtonsoft.Json.dll</HintPath>
+      <HintPath>..\..\..\SpaceXpanseUnity\Assets\JsonDotNet\Assemblies\Windows\Newtonsoft.Json.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -50,12 +50,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="XAYAWrapper\XAYAWrapper.cs" />
+    <Compile Include="SpaceXpanseWrapper\SpaceXpanseWrapper.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram1.cd" />
-    <None Include="XAYAWrapper\XAYAWrapper.cs.meta" />
+    <None Include="SpaceXpanseWrapper\SpaceXpanseWrapper.cs.meta" />
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>

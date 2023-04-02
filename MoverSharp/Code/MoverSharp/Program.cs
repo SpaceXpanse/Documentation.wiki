@@ -8,7 +8,7 @@ namespace MoverSharp
         static string dPath = AppDomain.CurrentDomain.BaseDirectory;
         static int chainType = 0;
         static string storageType = "memory";
-        static string FLAGS_spacexpanse_rpc_url = "spacexpansegametest:spacexpansegametest@127.0.0.1:8396";
+        static string FLAGS_spacexpanse_rpc_url = "spacexpansegametest:spacexpansegametest@127.0.0.1:11998";
         static string host_s = "http://127.0.0.1";
         static string gamehostport_s = "8900";
 

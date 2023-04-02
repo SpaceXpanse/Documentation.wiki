@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Configuration;
@@ -12,9 +12,9 @@ using BitcoinLib.Auxiliary;
 using BitcoinLib.ExceptionHandling.Rpc;
 using BitcoinLib.Responses;
 using BitcoinLib.Services.Coins.Base;
-using BitcoinLib.Services.Coins.XAYA;
+using BitcoinLib.Services.Coins.SpaceXpanse;
 
-namespace XAYABitcoinLib
+namespace SpaceXpanseBitcoinLib
 {
     public partial class Form1 : Form
     {
@@ -23,7 +23,7 @@ namespace XAYABitcoinLib
             InitializeComponent();
         }
 
-        // Instantiate our XAYA coin service.
+        // Instantiate our SpaceXpanse coin service.
         private static ICoinService xayaCoinService;
         string daemonUrl, rpcUsername, rpcPassword, walletPassword;
         short rpcRequestTimeoutInSeconds;
@@ -149,19 +149,19 @@ namespace XAYABitcoinLib
             Console.WriteLine("Userpassword = " + cookie.Userpassword);
 
             // daemonUrl, rpcUsername, rpcPassword, walletPassword, rpcRequestTimeoutInSeconds
-            daemonUrl = ConfigurationManager.AppSettings["XAYA_DaemonUrl"]; //  + "/wallet/game.dat";
-            rpcUsername = cookie.Username; //  ConfigurationManager.AppSettings["XAYA_RpcUsername"]; //
-            rpcPassword = cookie.Userpassword; //  ConfigurationManager.AppSettings["XAYA_RpcPassword"]; //
-            walletPassword = ConfigurationManager.AppSettings["XAYA_WalletPassword"];
+            daemonUrl = ConfigurationManager.AppSettings["SpaceXpanse_DaemonUrl"]; //  + "/wallet/game.dat";
+            rpcUsername = cookie.Username; //  ConfigurationManager.AppSettings["SpaceXpanse_RpcUsername"]; //
+            rpcPassword = cookie.Userpassword; //  ConfigurationManager.AppSettings["SpaceXpanse_RpcPassword"]; //
+            walletPassword = ConfigurationManager.AppSettings["SpaceXpanse_WalletPassword"];
             rpcRequestTimeoutInSeconds = 60;
 
-            //daemonUrl = "http://localhost:8396/wallet/game.dat";
+            //daemonUrl = "http://localhost:11998/wallet/game.dat";
             //rpcUsername = "__cookie__";
             //rpcPassword = "b5abfa36d8b32edc45a94d31ad50062f832b77cccad35b94528e09833c36e502";
             //walletPassword = "MyWalletPassword";
             //rpcRequestTimeoutInSeconds = 60;
 
-            xayaCoinService = new XAYAService(daemonUrl, rpcUsername, rpcPassword, walletPassword, rpcRequestTimeoutInSeconds);
+            xayaCoinService = new SpaceXpanseService(daemonUrl, rpcUsername, rpcPassword, walletPassword, rpcRequestTimeoutInSeconds);
 
             this.Text = xayaCoinService.GetBlockCount().ToString();
 

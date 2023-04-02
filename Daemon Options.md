@@ -68,7 +68,7 @@ The default in SpaceXpanse is "legacy", however the default in Bitcoin is "p2sh-
 ## Ports
 
 -  `-port=<port>`: Listen for connections on <port> (default: 8394, testnet: 18394, regtest: 18495)
--  `-rpcport=<port>`: Listen for JSON-RPC connections on <port> (default: 8396, testnet: 18396, regtest: 18493)
+-  `-rpcport=<port>`: Listen for JSON-RPC connections on <port> (default: 11998, testnet: 18398, regtest: 18498)
 
 Port numbers differ between SpaceXpanse and Bitcoin. 
 

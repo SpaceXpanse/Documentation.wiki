@@ -19,7 +19,7 @@ Everything can be done through a single object, an ICoinService initialised as a
 
 For the sake of ease, we initialise that in the Form1\_Load method. It takes several parameters:
 
-- daemonURL: A URL to the daemon that includes the port and path to the wallet, e.g. http://localhost:8396/wallet/game.dat
+- daemonURL: A URL to the daemon that includes the port and path to the wallet, e.g. http://localhost:11998/wallet/game.dat
 - rpcUsername: The wallet requires a username and a password.
 - rpcPassword: The wallet requires a username and a password.
 - walletPassword: This is the password that encrypts the wallet. It is not used for game wallets, but is used for vault wallets. It&#39;s not used in the sample application.
@@ -36,8 +36,8 @@ These can be set in the app.config file in &quot;&lt;appSettings&gt;&quot;.
 	  <!-- Shared RPC settings end -->
 	
 	  <!-- SpaceXpanse settings start -->
-	  <add key="SpaceXpanse_DaemonUrl" value="http://localhost:8396/wallet/game.dat" />
-	  <add key="SpaceXpanse_DaemonUrl_Testnet" value="http://localhost:18396" />
+	  <add key="SpaceXpanse_DaemonUrl" value="http://localhost:11998/wallet/game.dat" />
+	  <add key="SpaceXpanse_DaemonUrl_Testnet" value="http://localhost:18398" />
 	  <add key="SpaceXpanse_WalletPassword" value="MyWalletPassword" />
 	  <add key="SpaceXpanse_RpcUsername" value="__cookie__" />
 	  <add key="SpaceXpanse_RpcPassword" value="b5abfa36d8b32edc45a94d31ad50062f832b77cccad35b94528e09833c36e502" />
@@ -63,7 +63,7 @@ You can set the SpaceXpanseService parameters however you wish. The sample appli
 	rpcRequestTimeoutInSeconds = 60;
 
 
-Also note that you must include the path to the wallet when you set the path to the daemon. You can set the URL as &quot;http://localhost:8396/&quot;, but you will then need to include the wallet path, e.g. &quot;/wallet/game.dat&quot;. You do not need to include the wallet file name (wallet.dat) because it is always the same.
+Also note that you must include the path to the wallet when you set the path to the daemon. You can set the URL as &quot;http://localhost:11998/&quot;, but you will then need to include the wallet path, e.g. &quot;/wallet/game.dat&quot;. You do not need to include the wallet file name (wallet.dat) because it is always the same.
 
 Once you have your parameters correct, you can instantiate your SpaceXpanseService as shown below:
 

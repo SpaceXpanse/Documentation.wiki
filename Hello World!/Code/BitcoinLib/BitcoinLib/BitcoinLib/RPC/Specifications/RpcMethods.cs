@@ -1,4 +1,4 @@
-﻿// Copyright (c) 2014 - 2016 George Kimionis
+// Copyright (c) 2014 - 2016 George Kimionis
 // See the accompanying file LICENSE for the Software License Aggrement
 
 namespace BitcoinLib.RPC.Specifications
@@ -117,7 +117,7 @@ namespace BitcoinLib.RPC.Specifications
         walletpassphrase,
         walletpassphrasechange,
 
-        //XAYA
+        //SpaceXpanse
         name_update,
         name_list,
         waitforchange,

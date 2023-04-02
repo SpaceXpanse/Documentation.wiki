@@ -643,11 +643,11 @@
       "hideWarningsAndErrors": true
     },
     "restore": {
-      "projectUniqueName": "C:\\Users\\Renegade\\Source\\Repos\\XAYABitcoinLib\\BitcoinLib\\BitcoinLib.csproj",
+      "projectUniqueName": "C:\\Users\\Renegade\\Source\\Repos\\SpaceXpanseBitcoinLib\\BitcoinLib\\BitcoinLib.csproj",
       "projectName": "BitcoinLib",
-      "projectPath": "C:\\Users\\Renegade\\Source\\Repos\\XAYABitcoinLib\\BitcoinLib\\BitcoinLib.csproj",
+      "projectPath": "C:\\Users\\Renegade\\Source\\Repos\\SpaceXpanseBitcoinLib\\BitcoinLib\\BitcoinLib.csproj",
       "packagesPath": "C:\\Users\\Renegade\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Renegade\\Source\\Repos\\XAYABitcoinLib\\BitcoinLib\\obj\\",
+      "outputPath": "C:\\Users\\Renegade\\Source\\Repos\\SpaceXpanseBitcoinLib\\BitcoinLib\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"

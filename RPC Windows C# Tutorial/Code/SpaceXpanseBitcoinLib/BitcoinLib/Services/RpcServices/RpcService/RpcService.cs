@@ -1,4 +1,4 @@
-﻿// Copyright (c) 2014 - 2016 George Kimionis
+// Copyright (c) 2014 - 2016 George Kimionis
 // See the accompanying file LICENSE for the Software License Aggrement
 
 using System;
@@ -750,10 +750,10 @@ namespace BitcoinLib.Services
             return Parameters.CoinLongName;
         }
 
-        #region XAYA
+        #region SpaceXpanse
 
         /// <summary>
-        /// XAYA: Updates the value for a name. 
+        /// SpaceXpanse: Updates the value for a name. 
         /// </summary>
         /// <param name="name">The name to update. Must contain the namespace as well.</param>
         /// <param name="value">The values to update formatted as JSON.</param>
@@ -765,7 +765,7 @@ namespace BitcoinLib.Services
         }
 
         /// <summary>
-        /// XAYA: This gets all the names contained in a wallet. It includes names that were in the wallet in the past, but are no longer in there. Those are marked with ismine=false. 
+        /// SpaceXpanse: This gets all the names contained in a wallet. It includes names that were in the wallet in the past, but are no longer in there. Those are marked with ismine=false. 
         /// </summary>
         /// <returns>Returns a List of GetNameListResponse objects. </returns>
         public List<GetNameListResponse> GetNameList()
@@ -774,12 +774,12 @@ namespace BitcoinLib.Services
         }
 
         /// <summary>
-        /// XAYA: Registers a name on the XAYA blockchain. 
+        /// SpaceXpanse: Registers a name on the SpaceXpanse blockchain. 
         /// </summary>
         /// <param name="name">The name to register. It must include the namespace, e.g. "p/".</param>
         /// <param name="value">The value must be valid JSON, e.g. "{}". </param>
         /// <param name="parameters">Any parameters to send. This can be a new/null object.</param>
-        /// <returns>A XAYA txid is returned if the registration succeeds. Otherwise, "Failed." is returned.</returns>
+        /// <returns>A SpaceXpanse txid is returned if the registration succeeds. Otherwise, "Failed." is returned.</returns>
         public string RegisterName(string name, string value, object parameters)
         {
             string r = "Failed.";
@@ -807,7 +807,7 @@ namespace BitcoinLib.Services
         }
 
         /// <summary>
-        /// XAYA: Checks to see if a name exists. Text fields show "Does not exist." if the name does not exist, numeric fields return -1 if it does not exist, and boolean fileds return false if the name does not exist. Otherwise, regular data is returned.
+        /// SpaceXpanse: Checks to see if a name exists. Text fields show "Does not exist." if the name does not exist, numeric fields return -1 if it does not exist, and boolean fileds return false if the name does not exist. Otherwise, regular data is returned.
         /// </summary>
         /// <param name="name">The name to check. It must be a valid name and include the namespace, e.g. "p/".</param>
         /// <returns>Returns a GetShowNameResponse object. Text fields show "Does not exist." if the name does not exist, numeric fields return -1 if it does not exist, and boolean fileds return false if the name does not exist. Otherwise, regular data is returned.</returns>        
@@ -844,7 +844,7 @@ namespace BitcoinLib.Services
         //}
 
         // RYAN - I think these should be in the wrapper, and not here in the RPC code. 
-        // They're from libxayagame, and not from the XAYA daemon. We're a bit muddy this way.
+        // They're from libxayagame, and not from the SpaceXpanse daemon. We're a bit muddy this way.
         public void WaitForChange()
         {
             _rpcConnector.MakeRequest<string>(RpcMethods.waitforchange);
@@ -855,25 +855,25 @@ namespace BitcoinLib.Services
             return _rpcConnector.MakeRequest<GetGameStateResponse>(RpcMethods.getcurrentstate);
         }
 
-        #region XAYA utilities for error checking, etc.
+        #region SpaceXpanse utilities for error checking, etc.
 
         /// <summary>
-        /// XAYA: Returns whether or not a name is valid.
+        /// SpaceXpanse: Returns whether or not a name is valid.
         /// </summary>
         /// <param name="name">The name including the namespace.</param>
-        /// <param name="XAYAnamespace">Optional. The namespace to check in, e.g. "p/" for a player name or for a game name, "g/".</param>
+        /// <param name="SpaceXpansenamespace">Optional. The namespace to check in, e.g. "p/" for a player name or for a game name, "g/".</param>
         /// <returns>True if the name is valid. False if the name is not valid.</returns>
-        private static bool IsValidName(string name, string XAYAnamespace = "p/")
+        private static bool IsValidName(string name, string SpaceXpansenamespace = "p/")
         {
             bool result = false;
-            if (XAYAnamespace.Length != 2 && !XAYAnamespace.EndsWith("/"))
+            if (SpaceXpansenamespace.Length != 2 && !SpaceXpansenamespace.EndsWith("/"))
             {
                 // All namespaces must be 1 character and 1 "/".
                 // Namespaces must use a lower case a-z character. We're not checking for that here though.
                 return false;
             }
 
-            if (name.StartsWith(XAYAnamespace) && name.Length >= 3 && name.Length < 255)
+            if (name.StartsWith(SpaceXpansenamespace) && name.Length >= 3 && name.Length < 255)
             {
                 // If the above tests pass, then we have a valid name.
                 // Should check on the maximum length though...
@@ -884,7 +884,7 @@ namespace BitcoinLib.Services
         }
 
         /// <summary>
-        /// XAYA: Returns whether or not a string is valid JSON. 
+        /// SpaceXpanse: Returns whether or not a string is valid JSON. 
         /// From https://stackoverflow.com/questions/14977848/how-to-make-sure-that-string-is-valid-json-using-json-net
         /// </summary>
         /// <param name="strInput">The string to check.</param>
