@@ -25,7 +25,7 @@
 
 ### SpaceXpanse Specifications
 
-* [SpaceXpanse Specifications](https://github.com/SpaceXpanse/rod-core-wallet/tree/master/doc/spacexpanse/)
+* [SpaceXpanse Specifications](https://github.com/SpaceXpanse/rod-core-wallet/tree/0.6.8/doc/spacexpanse/)
 
 ### Downloads
 

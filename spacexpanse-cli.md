@@ -162,9 +162,9 @@ The parameters are:
 - Name: "p/Bugs Bunny"
 - Value: "{}"
 
-The name must have a namespace. For player accounts this is "p/". Everything after that is the "name" per se. Refer to [Name and Value Restrictions](https://github.com/SpaceXpanse/rod-core-wallet/tree/master/doc/spacexpanse/blockchain.md#name-and-value-restrictions-) for more information. 
+The name must have a namespace. For player accounts this is "p/". Everything after that is the "name" per se. Refer to [Name and Value Restrictions](https://github.com/SpaceXpanse/rod-core-wallet/tree/0.6.8/doc/spacexpanse/blockchain.md#name-and-value-restrictions-) for more information. 
 
-The value must be valid JSON. In this case we simply send an empty value. There's no reason to do more than that if the goal is to simply register a name. However, it could include an initial move in a game. (Refer to [Moves](https://github.com/SpaceXpanse/rod-core-wallet/tree/master/doc/spacexpanse/games.md#moves-) for the "move" specification.)
+The value must be valid JSON. In this case we simply send an empty value. There's no reason to do more than that if the goal is to simply register a name. However, it could include an initial move in a game. (Refer to [Moves](https://github.com/SpaceXpanse/rod-core-wallet/tree/0.6.8/doc/spacexpanse/games.md#moves-) for the "move" specification.)
 
 The return value for that command was "1e57a1136711e008f5046025613c1835515eb7adf175a15bab8a52b3eec28e5f". You can verify this on the SpaceXpanse blockchain by using spacexpanse-cli, or you can check the SpaceXpanse blockchain explorer [here](https://explorer.spacexpanse.org/tx/1e57a1136711e008f5046025613c1835515eb7adf175a15bab8a52b3eec28e5f).
 

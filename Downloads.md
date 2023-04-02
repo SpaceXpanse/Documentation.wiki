@@ -48,11 +48,11 @@ Code for tutorials is available in the [SpaceXpanse Tutorial Code repository](ht
 
 ### Hello World
 
-Code for the Hello World tutorials is available in the [SpaceXpanse Tutorial Code repository](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/tree/master/Hello-World).
+Code for the Hello World tutorials is available in the [SpaceXpanse Tutorial Code repository](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/tree/0.6.8/Hello-World).
 
 ### Mover
 
-Code for the Mover tutorials is available in the [SpaceXpanse Tutorial Code repository](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/tree/master/Mover).
+Code for the Mover tutorials is available in the [SpaceXpanse Tutorial Code repository](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/tree/0.6.8/Mover).
 
 The C++ Mover code is part of integrated tests, and is available in the [libspex repository](https://github.com/spacexpanse/libspex).
 
@@ -60,6 +60,6 @@ The C++ Mover code is part of integrated tests, and is available in the [libspex
 
 The Ships source code demonstrates how to use the `sqlitegame` class and the SpaceXpanse Side Channels technology for real-time games. 
 
-The Ships source code is split into the [front end code](https://github.com/spacexpanse/ships_frontend) in its own repository, and the GSP code, which is [part of the libspex library](https://github.com/spacexpanse/libspex/blob/master/ships/README.md). 
+The Ships source code is split into the [front end code](https://github.com/spacexpanse/ships_frontend) in its own repository, and the GSP code, which is [part of the libspex library](https://github.com/spacexpanse/libspex/blob/0.6.8/ships/README.md). 
 
 

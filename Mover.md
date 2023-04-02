@@ -2,7 +2,7 @@
 
 If you haven't already, make certain to [download or clone the libspex repository](https://github.com/spacexpanse/libspex). You will need to build libspex from source. See the [libspex README here](https://github.com/spacexpanse/libspex) for how to build it. 
 
-Before proceeding, you should read the [Mover README document](https://github.com/spacexpanse/libspex/blob/master/mover/README.md).
+Before proceeding, you should read the [Mover README document](https://github.com/spacexpanse/libspex/blob/0.6.8/mover/README.md).
 
 The following tutorial is not a code walk through. It is a high-level overview of some of the most important elements and concepts that the Mover sample game demonstrates. You may wish to open and read the code when it's being described below. 
 

@@ -56,7 +56,7 @@ However, when you run the QT wallet, you must set several flags or you won't be 
 - -zmqpubrawtx=tcp://127.0.0.1:28332: See below
 - -zmqpubgameblocks=tcp://127.0.0.1:28332: See below
 
-For information about the ZeroMQ flags, refer to the Bitcoin documentation on it [here](https://github.com/bitcoin/bitcoin/blob/master/doc/zmq).
+For information about the ZeroMQ flags, refer to the Bitcoin documentation on it [here](https://github.com/bitcoin/bitcoin/blob/0.6.8/doc/zmq).
 
 By default, the wallet runs on mainnet. If you wish to use testnet or regtestnet, you can use 1 of these flags (but not both).
 

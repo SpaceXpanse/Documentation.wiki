@@ -20,7 +20,7 @@ The **front end** is the GUI where end users interact with the game.
 
 # The Relationships Between Those Components
 
-Implementations may differ, but the first diagram described here mirrors the approach taken in the [Mover sample game](https://github.com/spacexpanse/libspex/tree/master/mover).
+Implementations may differ, but the first diagram described here mirrors the approach taken in the [Mover sample game](https://github.com/spacexpanse/libspex/tree/0.6.8/mover).
 
 The relationships between the various components can be visualised as shown below. The red components are parts of the SpaceXpanse platform. The green components are written by game developers. The arrows represent the flow of information. 
 

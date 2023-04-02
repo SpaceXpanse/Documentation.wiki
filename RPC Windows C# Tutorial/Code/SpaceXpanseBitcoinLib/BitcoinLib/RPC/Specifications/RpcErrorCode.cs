@@ -1,9 +1,9 @@
-﻿// Copyright (c) 2014 - 2016 George Kimionis
+// Copyright (c) 2014 - 2016 George Kimionis
 // See the accompanying file LICENSE for the Software License Aggrement
 
 namespace BitcoinLib.RPC.Specifications
 {
-    //  As of: https://github.com/bitcoin/bitcoin/blob/master/src/rpcprotocol.h 
+    //  As of: https://github.com/bitcoin/bitcoin/blob/0.6.8/src/rpcprotocol.h 
     //  Note: Do not alter enum members' capitalization
     //  Note: It's alright if the enum is not complete (for altcoins etc), the plain rpc error code number will be used instead in RpcInternalServerErrorException()
     public enum RpcErrorCode

@@ -252,7 +252,7 @@ In hex that is:
 
 **NOTE:** In our example here we are using spacexpanse-tx and its `create` method. For a production game, utility, or exchange you would be more likely to use the `createrawtransaction` and `namerawtransaction` RPC methods available in spacexpansed. This will be addressed in a future tutorial on the topic. If you wish to see examples for this, refer to the following URLs:
 
-    https://github.com/SpaceXpanse/rod-core-wallet/blob/master/test/functional/spacexpanse_trading.py
+    https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/test/functional/spacexpanse_trading.py
     https://github.com/SpaceXpanse/rod-core-wallet/blob/76fc6ef71b8aaafe888096d8878891fbd3dd7109/test/functional/test_framework/names.py#L85
 
 ## Assembling the Atomic Transaction

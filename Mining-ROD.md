@@ -1,6 +1,6 @@
 # Mining ROD
 
-SpaceXpanse uses a unique [triple-purpose mining](https://github.com/SpaceXpanse/rod-core-wallet/blob/master/doc/spacexpanse/mining.md) strategy to arrive at consensus and secure the blockchain. Two algorithms are used:
+SpaceXpanse uses a unique [triple-purpose mining](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/mining.md) strategy to arrive at consensus and secure the blockchain. Two algorithms are used:
 
 1. SHA-256d (merge mined)
 1. Neo-scrypt (solo or pool mined)

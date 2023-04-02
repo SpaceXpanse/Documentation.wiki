@@ -18,7 +18,7 @@ What we will cover here is how to create a SQLite game with libspex.
 
 ## Download the Code
 
-The Hello World with SQLite code is available in the [SpaceXpanse Tutorial Code respository](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/tree/master/Hello-World/Hello-World-with-SQLite).
+The Hello World with SQLite code is available in the [SpaceXpanse Tutorial Code respository](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/tree/0.6.8/Hello-World/Hello-World-with-SQLite).
 
 ## Includes
 

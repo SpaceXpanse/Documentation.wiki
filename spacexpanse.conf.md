@@ -4,7 +4,7 @@ The spacexpanse.conf file in the data directory lets you set default options for
 
 These options are set whether you run spacexpansed directly, run the SpaceXpanse QT wallet, or run the SpaceXpanse Electron wallet. 
 
-You can find an example spacexpanse.conf file in the [SpaceXpanse Core respository here](https://github.com/SpaceXpanse/rod-core-wallet/blob/1.8/share/examples/spacexpanse.conf) or [here](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/blob/master/examples/spacexpanse-generated.conf) and a different (older) one [here](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/blob/master/examples/spacexpanse.conf).
+You can find an example spacexpanse.conf file in the [SpaceXpanse Core respository here](https://github.com/SpaceXpanse/rod-core-wallet/blob/1.8/share/examples/spacexpanse.conf) or [here](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/blob/0.6.8/examples/spacexpanse-generated.conf) and a different (older) one [here](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/blob/0.6.8/examples/spacexpanse.conf).
 
 You can get a complete list of options with descriptions by running this command:
 

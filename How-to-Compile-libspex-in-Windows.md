@@ -20,7 +20,7 @@ Type 'Y' to close the terminal and restart MSYS2 MingGW 64-bit again.
 
 Next, run this command to get and run the script that will build libspex for you.
 
-	curl -o ./build.sh https://raw.githubusercontent.com/spacexpanse/SpaceXpanse_tutorial_code/master/libspex/Compile-scripts/build.sh; ./build.sh
+	curl -o ./build.sh https://raw.githubusercontent.com/spacexpanse/SpaceXpanse_tutorial_code/0.6.8/libspex/Compile-scripts/build.sh; ./build.sh
 
 You may need to press `Enter` and enter `Y` 1 or more times for the build to begin. 
 
@@ -34,7 +34,7 @@ Congratulations! You've just built your own GSP using libspex. You can now proce
 
 Run this command to get and run the script that will build lite mode libraries for you.
 
-	curl -o ./buildLiteMode.sh https://raw.githubusercontent.com/spacexpanse/SpaceXpanse_tutorial_code/master/libspex/Compile-scripts/buildLiteMode.sh; ./buildLiteMode.sh
+	curl -o ./buildLiteMode.sh https://raw.githubusercontent.com/spacexpanse/SpaceXpanse_tutorial_code/0.6.8/libspex/Compile-scripts/buildLiteMode.sh; ./buildLiteMode.sh
 
 ## Update libspex
 

@@ -208,7 +208,7 @@ Your balance will be returned similar to this:
 
 Before we create a name, it would be useful to know what a name is. The short answer is that it's a unique ID that only the owner can control. Let's find out what that means. 
 
-From the [SpaceXpanse Specifications blockchain document](https://github.com/SpaceXpanse/rod-core-wallet/tree/master/doc/spacexpanse/blockchain.md#name-and-value-restrictions-):
+From the [SpaceXpanse Specifications blockchain document](https://github.com/SpaceXpanse/rod-core-wallet/tree/0.6.8/doc/spacexpanse/blockchain.md#name-and-value-restrictions-):
 
 <blockquote>
 
