@@ -234,6 +234,8 @@ The `p/` namespace is used for game accounts, i.e. "p" is for "player".
 
 The `g/` namespace is used for game accounts, i.e. "g" is for "game".
 
+_**But this is subject to change in some of the next versions!**_
+
 Some examples of valid names include:
 
 - p/Rita
