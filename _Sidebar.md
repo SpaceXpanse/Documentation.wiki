@@ -30,7 +30,7 @@
 ### Downloads
 
 * [Downloads for developers](Downloads)
-* [SpaceXpanse tutorials code](https://github.com/SpaceXpanse/Documentation/code)
+* [SpaceXpanse tutorials code](https://github.com/SpaceXpanse/Documentation/Code)
 
 ### Tools
 
