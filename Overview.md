@@ -4,7 +4,7 @@ The SpaceXpanse ROD blockchain is a decentralized data store. And there are 3 ma
 
 1. Daemon or headless part of ROD core wallet 
 2. Game state processor or GSP
-3. Front end or Metaverse Simulator
+3. Front end or Metaverse
 
 
 The daemon (spacexpansed) is the software that interfaces with the ROD blockchain. It has a JSON-RPC interface to create accounts, make moves in games, etc.
