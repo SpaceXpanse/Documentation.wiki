@@ -13,10 +13,6 @@ The following are pools you can mine with.
 
 - SHA-256d: [MiningPoolStats](https://miningpoolstats.stream/spacexpanse-sha)
 - Neo-scrypt: [MiningPoolStats](https://miningpoolstats.stream/spacexpanse-neoscrypt)
-- Neo-scrypt: [Zergpool](https://zergpool.com/site/mining?algo=neoscrypt-spacexpanse)
-- Neo-scrypt: [F2pool](https://www.f2pool.com/coin/spacexpanse)
-- Neo-scrypt: [zpool](https://zpool.ca/coins)
-- Neo-scrypt: [flarehashr](https://yiimp.flarehashr.com/ )
 
 ### Neo-scrypt Pool Mining
 
