@@ -1,6 +1,6 @@
-## [Overview](Home)
+## Overview
 
-### Start Here
+### [Start Here](https://github.com/SpaceXpanse/Documentation/wiki/Overview)
 
 
 * [Step 0: Blockchain Basics](Blockchain-Basics)
