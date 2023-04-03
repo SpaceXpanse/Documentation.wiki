@@ -24,8 +24,7 @@ Regarding the `git checkout 1.2`, visit [https://github.com/SpaceXpanse/rod-core
 Regarding `make -j2`, "2" is the number of cores to use to build spacexpansed. Choose a higher number to build spacexpansed faster. 
 
     git clone https://github.com/SpaceXpanse/rod-core-wallet
-    cd spacexpanse
-    git checkout 1.7
+    cd rod-core-wallet
     ./autogen.sh
     ./configure
     make -j2
