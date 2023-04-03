@@ -41,4 +41,4 @@ You can now run and use:
 - spacexpanse-cli
 - spacexpansed
 
-[See here for how to run spacexpansed with options](https://github.com/SpaceXpanse/Documentation/First-steps).
+[See here for how to run spacexpansed with options](https://github.com/SpaceXpanse/Documentation/wiki/First-steps).
