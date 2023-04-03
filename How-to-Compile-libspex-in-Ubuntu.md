@@ -45,6 +45,18 @@ The [Bitcoin-Core libsecp256k1 library](https://github.com/bitcoin-core/secp256k
     sudo make install
 
 
+### Build Googletest from Source
+
+`googletest` must be built from source. 
+
+    cd ~/
+    git clone https://github.com/google/googletest
+    cd googletest
+    cmake .
+    make -j4
+    sudo make install/strip
+
+
 ### Build and Install SpaceXpanse Eth-Utils
 
 The [SpaceXpanse Eth-Utils library](https://github.com/spacexpanse/eth-utils) is a small C++ library that implements basic building blocks for working with Ethereum from C++.
@@ -55,6 +67,7 @@ The [SpaceXpanse Eth-Utils library](https://github.com/spacexpanse/eth-utils) is
     ./autogen.sh
     ./configure
     make -j4
+    sudo make install
 
 
 ### Build and Install JSONCPP from Source
@@ -84,18 +97,6 @@ JSON-RPC-CPP must be built from source because the available packages are not fr
     git clone https://github.com/cinemast/libjson-rpc-cpp
     cd libjson-rpc-cpp
     cmake . -DREDIS_SERVER=NO -DREDIS_CLIENT=NO -DCOMPILE_TESTS=NO -DCOMPILE_EXAMPLES=NO -DWITH_COVERAGE=NO
-    make -j4
-    sudo make install/strip
-
-
-### Build Googletest from Source
-
-`googletest` must be built from source. 
-
-    cd ~/
-    git clone https://github.com/google/googletest
-    cd googletest
-    cmake .
     make -j4
     sudo make install/strip
 
