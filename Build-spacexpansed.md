@@ -13,20 +13,26 @@ Open a terminal and issue the following commands.
 
 Issue the following command to install dependencies.
 
-    sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3 libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-test-dev libboost-thread-dev
+    sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3 libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-test-dev libboost-thread-dev  
+
+## Install libdb4.8 (Berkeley DB)  
+
+    wget https://raw.githubusercontent.com/SpaceXpanse/rod-core-wallet/0.6.8/contrib/install_db4.sh  
+    chmod +x install_db4.sh  
+    ./install_db4.sh ~/db4  
 
 ## Build spacexpansed
 
 Next, build and install spacexpansed with the commands below. 
 
-Regarding the `git checkout 1.2`, visit [https://github.com/SpaceXpanse/rod-core-wallet/branches](https://github.com/SpaceXpanse/rod-core-wallet/branches) and choose the most up-to-date version, e.g. 1.1, 1.2, 1.3, etc.
+Regarding the `git checkout 0.6.8`, visit [https://github.com/SpaceXpanse/rod-core-wallet/branches](https://github.com/SpaceXpanse/rod-core-wallet/branches) and choose the most up-to-date version, e.g. 0.1, 0.2, 0.3, etc.
 
 Regarding `make -j2`, "2" is the number of cores to use to build spacexpansed. Choose a higher number to build spacexpansed faster. 
 
     git clone https://github.com/SpaceXpanse/rod-core-wallet
     cd rod-core-wallet
     ./autogen.sh
-    ./configure
+    export BDB_PREFIX='/home/bello/db4/db4' ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include"
     make -j2
     sudo make install
 
