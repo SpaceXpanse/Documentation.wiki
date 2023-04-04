@@ -27,12 +27,15 @@ Next, build and install spacexpansed with the commands below.
 
 Regarding the `git checkout 0.6.8`, visit [https://github.com/SpaceXpanse/rod-core-wallet/branches](https://github.com/SpaceXpanse/rod-core-wallet/branches) and choose the most up-to-date version, e.g. 0.1, 0.2, 0.3, etc.
 
+Regarding the `--without-gui --without-miniupnpc' makes spacexpansed without GUI and ability to automatically open ports on the router, but is nessesary in most cases when compiling on Ubuntu 20.XX. If you wat GUI on Linux, please use Ubuntu 18.XX. 
+
 Regarding `make -j2`, "2" is the number of cores to use to build spacexpansed. Choose a higher number to build spacexpansed faster. 
 
     git clone https://github.com/SpaceXpanse/rod-core-wallet
     cd rod-core-wallet
     ./autogen.sh
-    export BDB_PREFIX='/home/bello/db4/db4' ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include"
+    export BDB_PREFIX='/home/bello/db4/db4'
+    ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include" --without-gui --without-miniupnpc
     make -j2
     sudo make install
 
