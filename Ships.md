@@ -13,21 +13,21 @@ The following documents how to get Ships up and running and how to play the game
 
 The first thing you need is the SpaceXpanse Electron wallet. Download it from the SpaceXpanse Download page here:
 
-https://www.spacexpanse.org/wallet
+https://github.com/SpaceXpanse/rod-core-wallet/releases
 
-When you install the wallet, there’s an option to download the blockchain. This will significantly accelerate the blockchain synchronisation. Choose “Yes” if your blockchain isn’t already sync’d. The blockchain will then quickly synchronise.
+When you install the wallet, there’s an option to download the blockchain. This will significantly accelerate the blockchain synchronization. Choose “Yes” if your blockchain isn’t already sync’d. The blockchain will then quickly synchronize.
 
 ## 2. ROD
 
 You need a tiny amount of ROD to buy your SpaceXpanse name and pay transactions fees when you open/close a Side Channel. If you don’t have any ROD, go to our Ships Discord channel and ask for some. Make sure to paste in your ROD address from the Electron wallet that you got above. An admin will respond as soon as possible and send you some. The Ships Discord channel is here:
 
-https://discord.gg/zMzumVW
+https://discord.gg/uPJdncgrBe
 
 ## 3. Download and Run Ships
 
 Go to the Ships page and download the latest build from there.
 
-https://www.spacexpanse.org/ships/
+https://github.com/SpaceXpanse/libspex/releases
 
 Unzip the archive to a new folder then double-click the “Ships.exe” file to run Ships. You must wait for it to synchronise. You can see that in the top menu bar beside “State”. Also, see #4 in the diagram in step 4 below.
 
