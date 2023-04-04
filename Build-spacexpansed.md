@@ -27,7 +27,7 @@ Next, build and install spacexpansed with the commands below.
 
 Regarding the `git checkout 0.6.8`, visit [https://github.com/SpaceXpanse/rod-core-wallet/branches](https://github.com/SpaceXpanse/rod-core-wallet/branches) and choose the most up-to-date version, e.g. 0.1, 0.2, 0.3, etc.
 
-Regarding the `--without-gui --without-miniupnpc' makes spacexpansed without GUI and ability to automatically open ports on the router, but is nessesary in most cases when compiling on Ubuntu 20.XX. If you wat GUI on Linux, please use Ubuntu 18.XX. 
+Regarding the `--without-gui --without-miniupnpc`, it makes spacexpansed without GUI and ability to automatically open ports on the router, but is necessary in most cases when compiling on Ubuntu 20.XX. If you want GUI on Linux, please use Ubuntu 18.XX for now. 
 
 Regarding `make -j2`, "2" is the number of cores to use to build spacexpansed. Choose a higher number to build spacexpansed faster. 
 
