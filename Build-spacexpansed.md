@@ -18,7 +18,8 @@ Issue the following command to install dependencies.
 ## Install libdb4.8 (Berkeley DB)  
 
     wget https://raw.githubusercontent.com/SpaceXpanse/rod-core-wallet/0.6.8/contrib/install_db4.sh  
-    chmod +x install_db4.sh  
+    chmod +x install_db4.sh
+    mkdir ~/db4  
     ./install_db4.sh ~/db4  
 
 ## Build spacexpansed
