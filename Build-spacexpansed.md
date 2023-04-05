@@ -35,7 +35,7 @@ Regarding `make -j2`, "2" is the number of cores to use to build spacexpansed. C
     git clone https://github.com/SpaceXpanse/rod-core-wallet
     cd rod-core-wallet
     ./autogen.sh
-    export BDB_PREFIX='/home/SOMEUSER/db4'
+    export BDB_PREFIX='/home/SOMEUSER/db4/db4'
     ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include" --without-gui --without-miniupnpc
     make -j2
     sudo make install
