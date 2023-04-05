@@ -30,12 +30,14 @@ Regarding the `git checkout 0.6.8`, visit [https://github.com/SpaceXpanse/rod-co
 
 Regarding the `--without-gui --without-miniupnpc`, it makes spacexpansed without GUI and ability to automatically open ports on the router, but is necessary in most cases when compiling on Ubuntu 20.XX. If you want GUI on Linux, please use Ubuntu 18.XX for now. 
 
+Change 'YOURUSER' with your actual username.
+
 Regarding `make -j2`, "2" is the number of cores to use to build spacexpansed. Choose a higher number to build spacexpansed faster. 
 
     git clone https://github.com/SpaceXpanse/rod-core-wallet
     cd rod-core-wallet
     ./autogen.sh
-    export BDB_PREFIX='/home/SOMEUSER/db4/db4'
+    export BDB_PREFIX='/home/YOURUSER/db4/db4'
     ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include" --without-gui --without-miniupnpc
     make -j2
     sudo make install
