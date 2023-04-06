@@ -32,7 +32,7 @@ Regarding the `--without-gui --without-miniupnpc`, it makes spacexpansed without
 
 Change 'YOURUSER' with your actual username.
 
-Regarding `make -j2`, "2" is the number of cores to use to build spacexpansed. Choose a higher number to build spacexpansed faster. 
+Regarding `make -j"$(($(nproc)+1))"`, it's trying identify the max number of cores to use to build spacexpansed. Choose "2" or higher number to build spacexpansed faster if that's not working for you. 
 
     git clone https://github.com/SpaceXpanse/rod-core-wallet
     cd rod-core-wallet
