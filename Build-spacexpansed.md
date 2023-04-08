@@ -33,11 +33,11 @@ Regarding the `git checkout 0.6.8`, visit [https://github.com/SpaceXpanse/rod-co
 
 Regarding the `--without-gui --without-miniupnpc`, it makes spacexpansed without GUI and ability to automatically open ports on the router, but not is necessary in most cases when compiling on Ubuntu 20.XX. If you want GUI on Linux, please use Ubuntu 18.XX for now. 
 
-Regarding `make -j"$($(nproc))"`, it's trying identify the max number of cores to use to build spacexpansed. Choose "2" or higher number to build spacexpansed faster if that's not working for you. 
+Regarding `make -j"$(($(nproc)-1))"`, it's trying identify the max number of cores to use to build spacexpansed. Choose "2" or higher number to build spacexpansed faster if that's not working for you. 
 
     ./autogen.sh
     ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include" --without-gui --without-miniupnpc
-    make -j"$($(nproc))"
+    make -j"$(($(nproc)-1))"
     sudo make install
 
 # CONGRATULATIONS!
