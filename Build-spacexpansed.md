@@ -17,10 +17,11 @@ Issue the following command to install dependencies.
 
 ## Install libdb4.8 (Berkeley DB)  
 
-    wget https://raw.githubusercontent.com/SpaceXpanse/rod-core-wallet/0.6.8/contrib/install_db4.sh  
-    chmod +x install_db4.sh
-    mkdir ~/db4  
-    ./install_db4.sh ~/   
+    git clone https://github.com/SpaceXpanse/rod-core-wallet
+    cd rod-core-wallet 
+    chmod +x ./contrib/install_db4.sh
+    ./contrib/install_db4.sh `pwd`  
+    export BDB_PREFIX='/home/$USER/rod-core-wallet/db4'   
 
 ## Build spacexpansed
 
@@ -30,14 +31,11 @@ Regarding the `git checkout 0.6.8`, visit [https://github.com/SpaceXpanse/rod-co
 
 Regarding the `--without-gui --without-miniupnpc`, it makes spacexpansed without GUI and ability to automatically open ports on the router, but is necessary in most cases when compiling on Ubuntu 20.XX. If you want GUI on Linux, please use Ubuntu 18.XX for now. 
 
-Change 'YOURUSER' with your actual username.
+If getting errors during compilation, change '$USER' with your actual username.
 
 Regarding `make -j"$(($(nproc)+1))"`, it's trying identify the max number of cores to use to build spacexpansed. Choose "2" or higher number to build spacexpansed faster if that's not working for you. 
 
-    git clone https://github.com/SpaceXpanse/rod-core-wallet
-    cd rod-core-wallet
     ./autogen.sh
-    export BDB_PREFIX='/home/YOURUSER/db4'
     ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include" --without-gui --without-miniupnpc
     make -j"$(($(nproc)+1))"
     sudo make install
