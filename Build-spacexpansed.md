@@ -21,7 +21,7 @@ Issue the following command to install dependencies.
     cd rod-core-wallet 
     chmod +x ./contrib/install_db4.sh
     ./contrib/install_db4.sh `pwd`  
-    export BDB_PREFIX='/home/$USER/rod-core-wallet/db4'   
+    export BDB_PREFIX='$HOME/rod-core-wallet/db4'   
 
 ## Build spacexpansed
 
@@ -31,7 +31,7 @@ Regarding the `git checkout 0.6.8`, visit [https://github.com/SpaceXpanse/rod-co
 
 Regarding the `--without-gui --without-miniupnpc`, it makes spacexpansed without GUI and ability to automatically open ports on the router, but is necessary in most cases when compiling on Ubuntu 20.XX. If you want GUI on Linux, please use Ubuntu 18.XX for now. 
 
-If getting errors during compilation, change '$USER' with your actual username.
+If getting errors during compilation, change '$HOME' with your actual path.
 
 Regarding `make -j"$(($(nproc)+1))"`, it's trying identify the max number of cores to use to build spacexpansed. Choose "2" or higher number to build spacexpansed faster if that's not working for you. 
 
