@@ -17,13 +17,13 @@ Issue the following command to install dependencies.
 
 ## Install libdb4.8 (Berkeley DB)  
 
-If getting errors during compilation, change '$HOME' with your actual path.
+If getting errors during compilation, change '$PWD' with your actual path.
 
     git clone https://github.com/SpaceXpanse/rod-core-wallet
     cd rod-core-wallet 
     chmod +x ./contrib/install_db4.sh
     ./contrib/install_db4.sh `pwd`  
-    export BDB_PREFIX='$HOME/rod-core-wallet/db4'   
+    export BDB_PREFIX='$PWD/db4'   
 
 ## Build spacexpansed
 
