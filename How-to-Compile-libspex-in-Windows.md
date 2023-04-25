@@ -20,7 +20,7 @@ Type 'Y' to close the terminal and restart MSYS2 MingGW 64-bit again.
 
 Next, run this command to get and run the script that will build libspex for you.
 
-	curl -o ./build.sh https://raw.githubusercontent.com/spacexpanse/documentation/main/code/libspex/Compile-scripts/build.sh; ./build.sh
+	curl -o ./build.sh https://raw.githubusercontent.com/SpaceXpanse/Documentation/main/Code/libspex/Compile-scripts/build.sh; ./build.sh
 
 You may need to press `Enter` and enter `Y` 1 or more times for the build to begin. 
 
