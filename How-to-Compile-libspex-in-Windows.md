@@ -34,7 +34,7 @@ Congratulations! You've just built your own GSP using libspex. You can now proce
 
 Run this command to get and run the script that will build lite mode libraries for you.
 
-	curl -o ./buildLiteMode.sh https://raw.githubusercontent.com/spacexpanse/SpaceXpanse_tutorial_code/0.6.8/libspex/Compile-scripts/buildLiteMode.sh; ./buildLiteMode.sh
+	curl -o ./buildLiteMode.sh https://raw.githubusercontent.com/SpaceXpanse/Documentation/main/Code/libspex/Compile-scripts/buildLiteMode.sh; ./buildLiteMode.sh
 
 ## Update libspex
 
