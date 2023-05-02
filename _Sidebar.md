@@ -4,7 +4,7 @@
 
 
 * [Step 0: Blockchain Basics](Blockchain-Basics)
-* [Step 1: SpaceXpanse Daemon](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
+* [Step 1: SpaceXpanse Daemon](First-steps) &lt;= start here <!-- Using the two-em dash here - U+2E3A -->
 * [Step 2: The Game State Processor](The-Game-Processor)
 * [Step 3a: libspex Component Relationships](libspex-Component-Relationships)
 * [Step 3b: Compile libspex in Windows](How-to-Compile-libspex-in-Windows)
