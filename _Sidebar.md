@@ -4,12 +4,12 @@
 
 
 * [Step 0: Blockchain Basics](Blockchain-Basics)
-* [Step 1: spacexpansed](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
+* [Step 1: SpaceXpanse Daemon](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
 * [Step 2: The Game State Processor](The-Game-Processor)
 * [Step 3a: libspex Component Relationships](libspex-Component-Relationships)
 * [Step 3b: Compile libspex in Windows](How-to-Compile-libspex-in-Windows)
 * [Step 3b: Compile libspex in Ubuntu](How-to-Compile-libspex-in-Ubuntu)
-* [Step 4: Run spacexpansed for Games](Running-spacexpansed-for-Games)
+* [Step 4: Run SpaceXpanse Daemon for Games](Running-spacexpansed-for-Games)
 * [Step 5: Hello World! in C++](Hello-World-C--)
 * [Step 5: Hello World! in C#](Hello-World!)
 * [Step 5: Hello World! with SQLite](Hello-World-with-SQLite)
@@ -19,9 +19,9 @@
 
 <!-- * [Prerequisites](Prerequisites) -->
 
-### Build spacexpansed
+### Build ROD core wallet
 
-* [Build spacexpansed](Build-spacexpansed)
+* [Build ROD core wallet](Build-spacexpansed)
 
 ### SpaceXpanse ROD Specifications
 
@@ -34,8 +34,8 @@
 
 ### Tools
 
-* [spacexpansed](Running-spacexpansed-for-Games)
-* [spacexpanse-cli](spacexpanse-cli)
+* [SpaceXpanse Daemon](Running-spacexpansed-for-Games)
+* [SpaceXpanse Daemon CLI](spacexpanse-cli)
 * [Regtest](Regtestnet)
 
 ### libspex
