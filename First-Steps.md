@@ -162,7 +162,7 @@ You'll get a result similar to this:
 
 The value for `blocks` is the current block your client is synced with. The `headers` value is the current block number of the headers downloaded. Generally if you are still syncing, headers is greater than blocks. Once you are fully synced, blocks = headers.
 
-You can check if you are fully synced by checking the [block explorer](https://explorer.spacexpanse.org/), which should be on the latest block. 
+You can check if you are fully synced by checking the [block explorer](http://explorer1.rod.spacexpanse.org:3001/), which should be on the latest block. 
 
 On Linux you can use the following command to see the blocks come in in real time.
 
@@ -184,15 +184,15 @@ Or with curl:
 
 The daemon will return a single ROD address. It will look similar to the following.
 
-	CSdTuozaJbMsEjha54AbN6AFHSn4uT9nMX
+	RSdTuozaJbMsEjha54AbN6AFHSn4uT9nMX
 
 Copy and save the address that the daemon returned. You can use it to receive ROD now. (Do not use the example address above.)
 
 # Get Some ROD 
 
-Our examples use mainnet, which requires real ROD. For this tutorial you'll need less than 0.1 ROD. Developers can ask for that ROD in our [Forums](http://github.com/orgs/SpaceXpanse/discussions/), [Telegram](https://t.me/spacexpanse_en), or other channels. You need only provide us with a valid ROD address.
+Our examples use mainnet, which requires real ROD. For this tutorial you'll need less than 0.1 ROD. Developers can ask for that ROD in our [Discord](https://discord.gg/uPJdncgrBe) and navigate to **rod-airdrop-giveaway** channel. You need only provide us with a valid ROD address. There're other means to [obtain ROD coins](https://github.com/SpaceXpanse/Documentation/wiki/How-to-get-RODs) too.
 
-However, you can also do this on testnet or regtestnet for free. See [Getting Started with Regtestnet](regtestnet) for more information about that. 
+However, you can also do this on testnet or regtestnet for free. See [Getting Started with Regtestnet](https://github.com/SpaceXpanse/Documentation/wiki/Regtestnet) for more information about that. 
 
 # Get a Balance
 
@@ -235,6 +235,9 @@ The `p/` namespace is used for game accounts, i.e. "p" is for "player".
 The `g/` namespace is used for game accounts, i.e. "g" is for "game".
 
 _**But this is subject to change in some of the next versions!**_
+
+_The new namespaces can be `user/` and/or `u/` reserved for usernames, `dapp/` and/or `d/' for decentralized applications, `site/` and/or `s/' for decentralized websites through planned dDNS functionality and `meta/` and/or m/` for metaverses._ 
+
 
 Some examples of valid names include:
 
