@@ -236,7 +236,7 @@ The `g/` namespace is used for game accounts, i.e. "g" is for "game".
 
 _**But this is subject to change in some of the next versions!**_
 
-_The new namespaces can be `user/` and/or `u/` reserved for usernames, `dapp/` and/or `d/' for decentralized applications, `site/` and/or `s/' for decentralized websites through planned dDNS functionality and `meta/` and/or m/` for metaverses._ 
+_The new namespaces can be `user/` and/or `u/` reserved for usernames, `dapp/` and/or `d/` for decentralized applications, `site/` and/or `s/` for decentralized websites through planned dDNS functionality and `meta/` and/or `m/` for metaverses._ 
 
 
 Some examples of valid names include:
