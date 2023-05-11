@@ -31,17 +31,17 @@
 * [spacexpanse.conf](spacexpanse.conf)
 * [Daemon Options](Daemon-Options)
 
-#### Tools
-* [SpaceXpanse QT Toolkit](SpaceXpanse-QT-Toolkit) 
-* [SpaceXpanse Daemon](Running-spacexpansed-for-Games)
-* [SpaceXpanse Daemon CLI](spacexpanse-cli)
-* [Regtest](Getting-Started-with-Regtestnet) 
-
 #### RPC Methods
 
 * [SpaceXpanse RPC Methods](SpaceXpanse-RPC-Methods)
 	* [Quick List](SpaceXpanse-RPC-Methods-List)
 	* [Complete Reference](SpaceXpanse-RPC-Methods-Reference)
+
+#### Tools
+* [SpaceXpanse QT Toolkit](SpaceXpanse-QT-Toolkit) 
+* [SpaceXpanse Daemon](Running-spacexpansed-for-Games)
+* [SpaceXpanse Daemon CLI](spacexpanse-cli)
+* [Regtest](Getting-Started-with-Regtestnet) 
 
 ### libspex C++ library
 
