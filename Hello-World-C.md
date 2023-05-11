@@ -186,7 +186,7 @@ With that decided, we set the `height` and `hashHex` values.
 
 The height is the block height that we want our game to start at. This should be the highest possible block height that is prior to any moves being made in our game. There's no sense in processing blocks with no game data in them. 
 
-The hashHex is the block hash for that block. You can look up the block hash at http://explorer1.rod.spacexpanse.org:3001/. We're going to start our game at [block 555,555](http://explorer1.rod.spacexpanse.org:3001/block/555555). 
+The hashHex is the block hash for that block. You can look up the block hash at http://explorer1.rod.spacexpanse.org:3001/. We're going to start our game at [block 555,555](http://explorer1.rod.spacexpanse.org:3001/block-height/555555). 
 
 Go ahead and add that to the mainnet case as shown below.
 
