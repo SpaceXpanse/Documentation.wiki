@@ -1,5 +1,5 @@
 ## Menu
-[HOME](wiki)
+[**Home**](https://github.com/SpaceXpanse/Documentation/wiki)
 
 ### Step by step - from zero to hero
 * [Overview](https://github.com/SpaceXpanse/Documentation/wiki#quick-overview)
@@ -112,5 +112,5 @@
 * [ROD Mining](How-to-get-RODs#i-mining)
 
 
-[To top](#)
+[**To top**](#)
 
