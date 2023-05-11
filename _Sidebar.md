@@ -1,7 +1,7 @@
-## [Overview](https://github.com/SpaceXpanse/Documentation/wiki/Overview)
+## Menu
 
 ### Step by step - from zero to hero
-
+* [Overview](https://github.com/SpaceXpanse/Documentation/wiki/Overview)
 * [Step 0: Blockchain Basics](Blockchain-Basics)
 * [Step 1: SpaceXpanse Daemon](First-steps) <!-- &lt;= start here Using the two-em dash here - U+2E3A -->
 * [Step 2: The Game State Processor](The-Game-Processor)
@@ -21,7 +21,14 @@
 
 
 ### SpaceXpanse ROD blockchain 
-* [Specification](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf)
+* [Overview](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf)
+* [Tech Specs](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/specs.md)
+* [Blockchain Consensus Protocol](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/blockchain.md)
+* [Dual Algo Mining](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/mining.md)
+* [Currencies/Tokens](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/currencies.md)
+* [Games/dApps](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/games.md)
+* [Atomic Trading](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/trading.md)
+* [Daemon Interface](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/interface.md)
 
 ### ROD core wallet
 
@@ -48,9 +55,10 @@
 * [How to Compile libspex in Ubuntu 22.04](How-to-Compile-libspex-in-Ubuntu-22.04)
 * [How to Compile libspex in Windows](How-to-Compile-libspex-in-Windows)
 
-### SpaceXpance-Metaverse-Simulator 
+### SpaceXpance Metaverse Simulator 
 
 * [Documentation](https://github.com/SpaceXpanse/Metaverse/wiki)  
+* [Downloads](https://github.com/SpaceXpanse/Metaverse/releases)    
 
 ### Downloads
 
@@ -60,7 +68,7 @@
 * [SpaceXpanse Electron wallet help](Electron-Help) 
 -->
 #### Other
-* [SpaceXpanse Metaverse Simulator](https://github.com/SpaceXpanse/Metaverse/releases)     
+ 
 * [Downloads for developers](Downloads)
 * [SpaceXpanse tutorials code](https://github.com/SpaceXpanse/Documentation/tree/main/Code)
 
