@@ -178,9 +178,9 @@ switch (GetChain ())
 
 The `GetChain` method detects which chain we're on, i.e. mainnet, testnet, or [regtest](Regtestnet). We'll actually decide what chain we want to run on at runtime when we pass in a command line argument for `spacexpanse_rpc_url`. Here are some possibilities for mainnet, testnet, and regtest, respectively:
 
-- --spacexpanse_rpc_url="http://user:password@localhost:11998"
-- --spacexpanse_rpc_url="http://user:password@localhost:18398"
-- --spacexpanse_rpc_url="http://user:password@localhost:18498"
+- --spacexpanse_rpc_url="http://user:password@localhost:11999"
+- --spacexpanse_rpc_url="http://user:password@localhost:18399"
+- --spacexpanse_rpc_url="http://user:password@localhost:18499"
 
 With that decided, we set the `height` and `hashHex` values. 
 
