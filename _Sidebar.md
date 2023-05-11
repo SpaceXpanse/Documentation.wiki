@@ -60,7 +60,7 @@
 ### SpaceXpance Metaverse Simulator 
 
 * [Documentation](https://github.com/SpaceXpanse/Metaverse/wiki)  
-* [Downloads](https://github.com/SpaceXpanse/Metaverse/releases)    
+* [Releases](https://github.com/SpaceXpanse/Metaverse/releases)    
 
 ### Downloads
 
@@ -70,9 +70,9 @@
 * [SpaceXpanse Electron wallet help](Electron-Help) 
 -->
 #### Other
- 
+* [SpaceXpance Metaverse Simulator](https://github.com/SpaceXpanse/Metaverse/releases)     
 * [Downloads for developers](Downloads)
-* [SpaceXpanse tutorials code](https://github.com/SpaceXpanse/Documentation/tree/main/Code)
+* [Tutorials code](https://github.com/SpaceXpanse/Documentation/tree/main/Code)
 
 ### Tutorials
 
