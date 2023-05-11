@@ -33,7 +33,7 @@ The Hello World game that you're about to write does 1 simple thing: give people
 
 All the code for Hello World is available for you as a finished product here. You can either write the code yourself as we progress, or you can open up the code in your editor and follow along. 
 
-All Hello World tutorial code (and precompiled dependencies for Windows) is available in the [SpaceXpanse Tutorial Code repository](https://github.com/spacexpanse/SpaceXpanse_tutorial_code/). Please download it from there.
+All Hello World tutorial code (and precompiled dependencies for Windows) is available in the [SpaceXpanse Tutorial Code repository](https://github.com/SpaceXpanse/Documentation/tree/main/Code). Please download it from there.
 
 The repository contains some extra files/scripts to help with compilation and running. 
 
