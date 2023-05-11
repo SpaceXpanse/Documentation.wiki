@@ -20,7 +20,7 @@
 <!-- * [Prerequisites](Prerequisites) -->
 
 
-#### SpaceXpanse ROD blockchain 
+### SpaceXpanse ROD blockchain 
 * [Specification](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf)
 
 ### ROD core wallet
