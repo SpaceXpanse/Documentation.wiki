@@ -22,7 +22,6 @@
 
 ### SpaceXpanse ROD blockchain 
 * [Specification](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf)
-* [Atomic Transactions Tutorial](Atomic-Transactions)
 
 ### ROD core wallet
 
@@ -67,6 +66,7 @@
 
 ### Tutorials
 
+* [Atomic Transactions Tutorial](Atomic-Transactions)
 * [Getting Started with Regtest](Getting-Started-with-Regtestnet) 
 * [How to Wire Up libspex in C#](How-to-Wire-Up-libspex-in-C%23)
 * [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
