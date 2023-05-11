@@ -41,7 +41,6 @@
 * [SpaceXpanse QT Toolkit](SpaceXpanse-QT-Toolkit) 
 * [SpaceXpanse Daemon](Running-spacexpansed-for-Games)
 * [SpaceXpanse Daemon CLI](spacexpanse-cli)
-* [Regtest](Getting-Started-with-Regtestnet) 
 
 ### libspex C++ library
 
@@ -68,6 +67,7 @@
 
 #### Tutorials
 
+* [Getting Started with Regtest](Getting-Started-with-Regtestnet) 
 * [How to Wire Up libspex in C#](How-to-Wire-Up-libspex-in-C%23)
 * [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
 
