@@ -36,7 +36,7 @@
 
 * [SpaceXpanse Daemon](Running-spacexpansed-for-Games)
 * [SpaceXpanse Daemon CLI](spacexpanse-cli)
-* [Regtest](Getting Started with Regtestnet)
+* [Regtest](Getting-Started-with-Regtestnet)
 
 ### libspex
 
@@ -94,9 +94,9 @@
 
 * [Data Directory](Data-Directory)
 * [SpaceXpanse QT Toolkit](SpaceXpanse-QT-Toolkit)
-* [Get Some ROD](Get-Some-ROD)
+* [Get Some ROD](How-to-get-RODs)
 * [Game Engines](Game-Engines)
-* [Mining](Get-Some-ROD#Mining)
+* [Mining](How-to-get-RODs#Mining)
 
 
 
