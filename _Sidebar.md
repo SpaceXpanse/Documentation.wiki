@@ -26,9 +26,9 @@
 * [Blockchain Consensus Protocol](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/blockchain.md)
 * [Dual Algo Mining](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/mining.md)
 * [Currencies/Tokens](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/currencies.md)
+* [Daemon Interface](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/interface.md)
 * [Games/dApps](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/games.md)
 * [Atomic Trading](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/trading.md)
-* [Daemon Interface](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/interface.md)
 
 ### ROD core wallet
 
