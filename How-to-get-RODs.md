@@ -27,7 +27,7 @@ You will need to create an account, maybe verify your identity, and fund your ac
 To find available crypto exchanges, follow this [link](https://coinpaprika.com/coin/rod-spacexpanse/#!exchanges).  
 
 ## III. Get them for FREE
-- Using a crypto faucet that rewards you with small amounts of crypto coins for completing tasks, such as watching ads, playing games, or filling out surveys. You will need to have a crypto wallet address to receive the coins. You will also need to be patient, as faucets usually pay very little and have withdrawal limits.
+- Using a crypto faucet that rewards you with small amounts of crypto coins for completing tasks, such as watching ads, playing games, or filling out surveys. You will need to have a crypto wallet address to receive the coins. You will also need to be patient, as faucets usually pay very little and have withdrawal limits.  
 https://graviex.net/faucets/list -  look for ROD  
 https://xeggex.com/faucet - look for ROD  
 https://faucet.mecrypto.club/ROD/ - only miners can claim  
