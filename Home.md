@@ -1,4 +1,4 @@
-# SpaceXpanse Multiverse Dokumentation 101
+# SpaceXpanse Multiverse Documentation 101
 
 ### All the information will be placed here in a meaningful structured way 
 
