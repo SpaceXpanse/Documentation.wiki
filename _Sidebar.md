@@ -1,10 +1,10 @@
 ## Overview
 
-### [Start Here](https://github.com/SpaceXpanse/Documentation/wiki/Overview)
+### [Step by step - from zero to hero](https://github.com/SpaceXpanse/Documentation/wiki/Overview)
 
 
 * [Step 0: Blockchain Basics](Blockchain-Basics)
-* [Step 1: SpaceXpanse Daemon](First-steps) &lt;= start here <!-- Using the two-em dash here - U+2E3A -->
+* [Step 1: SpaceXpanse Daemon](First-steps) <!-- &lt;= start here Using the two-em dash here - U+2E3A -->
 * [Step 2: The Game State Processor](The-Game-Processor)
 * [Step 3a: libspex Component Relationships](libspex-Component-Relationships)
 * [Step 3b: Compile libspex in Windows](How-to-Compile-libspex-in-Windows)
@@ -13,17 +13,25 @@
 * [Step 5: Hello World! in C++](Hello-World-CXX)
 * [Step 5: Hello World! in C#](Hello-World-CX)
 * [Step 5: Hello World! with SQLite](Hello-World-with-SQLite)
-* [Step 6a: Mover Overview](Mover)
+<!-- * [Step 6a: Mover Overview](Mover) --
 * [Step 6b: Mover Console](Mover-Console-Tutorial)
 * [Step 6c: Mover Unity](Unity-Mover-Tutorial)
-
+-->
 <!-- * [Prerequisites](Prerequisites) -->
 
 ### ROD core wallet
 
 * [Build ROD core wallet](Build-spacexpansed)
-
 * [SpaceXpanse ROD Specifications](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf)
+* [Data Directory](Data-Directory)
+* [SpaceXpanse QT Toolkit](SpaceXpanse-QT-Toolkit)  
+
+### libspex
+
+* [libspex Component Relationships](libspex-Component-Relationships)
+* [How to Compile libspex in Ubuntu 20.04.03](How-to-Compile-libspex-in-Ubuntu)
+* [How to Compile libspex in Ubuntu 22.04](How-to-Compile-libspex-in-Ubuntu-22.04)
+* [How to Compile libspex in Windows](How-to-Compile-libspex-in-Windows)
 
 ### Downloads
 
@@ -36,12 +44,6 @@
 * [SpaceXpanse Daemon CLI](spacexpanse-cli)
 * [Regtest](Getting-Started-with-Regtestnet)
 
-### libspex
-
-* [libspex Component Relationships](libspex-Component-Relationships)
-* [How to Compile libspex in Ubuntu 20.04.03](How-to-Compile-libspex-in-Ubuntu)
-* [How to Compile libspex in Ubuntu 22.04](How-to-Compile-libspex-in-Ubuntu-22.04)
-* [How to Compile libspex in Windows](How-to-Compile-libspex-in-Windows)
 
 #### Tutorials
 
@@ -90,8 +92,7 @@
 
 ### Miscellaneous
 
-* [Data Directory](Data-Directory)
-* [SpaceXpanse QT Toolkit](SpaceXpanse-QT-Toolkit)
+
 * [Get Some ROD](How-to-get-RODs)
 * [Game Engines](Game-Engines)
 * [Mining](How-to-get-RODs#i-mining)
