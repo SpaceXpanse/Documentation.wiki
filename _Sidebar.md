@@ -50,10 +50,12 @@
 
 ### libspex C++ library
 
-* [libspex Component Relationships](libspex-Component-Relationships)
 * [How to Compile libspex in Ubuntu 20.04.03](How-to-Compile-libspex-in-Ubuntu)
 * [How to Compile libspex in Ubuntu 22.04](How-to-Compile-libspex-in-Ubuntu-22.04)
 * [How to Compile libspex in Windows](How-to-Compile-libspex-in-Windows)
+	* [List of Dependencies in Window](https://github.com/SpaceXpanse/Documentation/wiki/List-of-Dependencies-for-libspex-in-Windows)
+* [libspex Component Relationships](libspex-Component-Relationships)
+
 
 ### SpaceXpance Metaverse Simulator 
 
