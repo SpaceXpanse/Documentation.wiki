@@ -72,11 +72,9 @@
 #### Other
 * [SpaceXpance Metaverse Simulator](https://github.com/SpaceXpanse/Metaverse/releases)     
 * [Downloads for developers](Downloads)
-* [Tutorials code](https://github.com/SpaceXpanse/Documentation/tree/main/Code)
+* [Tutorials Code](https://github.com/SpaceXpanse/Documentation/tree/main/Code)
 
 ### Tutorials
-
-* [Tutorials code](https://github.com/SpaceXpanse/Documentation/tree/main/Code)
 
 * [Getting Started with Regtest](Getting-Started-with-Regtestnet) 
 * [How to Wire Up libspex in C#](How-to-Wire-Up-libspex-in-C%23)
@@ -98,6 +96,8 @@
 ##### Ships
 
 * [Ships](Ships) (How to get started playing)
+
+#### [Tutorials Code](https://github.com/SpaceXpanse/Documentation/tree/main/Code)
 
 <!-- #### Callbacks
 
