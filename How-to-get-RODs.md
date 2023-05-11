@@ -5,7 +5,7 @@ There are several ways to obtain ROD coins, depending on your preferences and go
 
 You can mine ROD solo with the following miners:  
 [NVIDIA Win64 Miner](https://github.com/SpaceXpanse/ccminer/releases)  
-_You just have to follow the instructions in Readme1st.txt: just add ROD address to the corresponding .bat file and then start it_.  
+_You just have to follow the instructions in Readme1st.txt: just add your ROD address to the corresponding .bat file and then start it_.  
 
 P.S. In the beginning¹ it was possible to mine them with CPU by using `generatetoaddress 100 YOURRODADDRESS 1000000000` in the wallet's console, where 100 is the number of blocks to be generated and 1000000000 is the number of iterations. It's only possible to find a block that way if you have a really powerful CPU and, preferably, untethered source of electricity. You can also change the algo by adding `sha256d` at the end of it but now it's virtually impossible to find block that way¹.
 
@@ -13,7 +13,7 @@ P.S. In the beginning¹ it was possible to mine them with CPU by using `generate
 You can mine ROD at pools with the following miners:  
 [NVIDIA Win64 Miner](https://github.com/SpaceXpanse/ccminer/releases)  
 [AMD Win64 and Linux64 Miner](https://github.com/SpaceXpanse/sgminer/releases)  
-_You just have to follow the instructions in Readme1st.txt: just add ROD address to the corresponding .bat file and then start it_.  
+_You just have to follow the instructions in Readme1st.txt: just add your ROD address to the corresponding .bat file and then start it_.  
 
 - **You can mine them at POOL as secondary coin while mining other coins ([merged mining](https://academy.binance.com/en/glossary/merged-mining)) with dedicated hardware (ASICs)**  
 It's an advanced method and requires specific hardware, so if you don't know how to do it, better stick to the others.
