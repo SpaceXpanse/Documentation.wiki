@@ -9,7 +9,7 @@
 
 #### Disclaimer
 
-Please be advised that this documentation may contain some inaccuracies and/or inconsistencies or even some factual errors because of, but not only, due to the nature of open source model itself.. 
+_Please be advised that this documentation may contain some inaccuracies and/or inconsistencies or even some factual errors because of, but not only, due to the nature of open source model itself.._ 
 ***
 
 ## Quick Overview
