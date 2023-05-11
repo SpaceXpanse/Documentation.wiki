@@ -5,7 +5,7 @@
 * [About the platform](https://github.com/SpaceXpanse/Whitepaper)  
 * [ROD blockchain specification](https://github.com/spacexpanse/rod-core-wallet/tree/0.6.8/doc/spacexpanse "Specification" )  
 * [How to get RODs](https://github.com/SpaceXpanse/Documentation/wiki/How-to-get-RODs)  
-* [SpaceXpanse Metaverse Simulator](https://github.com/SpaceXpanse/Metaverse/wiki)  
+<!-- * [SpaceXpanse Metaverse Simulator](https://github.com/SpaceXpanse/Metaverse/wiki) --> 
 
 #### Disclaimer
 
