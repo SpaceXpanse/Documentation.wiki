@@ -55,7 +55,7 @@ Keep in mind that ALL 3 of these Hello World implementations are for THE EXACT S
 
 Further, you could easily write your own version in Python, Ruby, or any other modern programming language.
 
-## Step 6: Mover
+## Go further with Mover
 Now that you've got some experience with the platform, it's time to look at implementing game logic. Hello World didn't have any significant game logic, but with Mover we have some very simple game logic to examine.
 
 Start with the [Mover Sample Game Overview](https://github.com/SpaceXpanse/Documentation/wiki/Mover). This is a high-level overview to explain the various moving parts and concepts behind Mover.
