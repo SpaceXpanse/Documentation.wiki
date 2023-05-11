@@ -1,5 +1,5 @@
 ## Menu
-[**Home**](https://github.com/SpaceXpanse/Documentation/wiki)
+[**HOME**](https://github.com/SpaceXpanse/Documentation/wiki)
 
 ### Step by step - from zero to hero
 * [Overview](https://github.com/SpaceXpanse/Documentation/wiki#quick-overview)
