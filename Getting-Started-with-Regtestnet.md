@@ -16,15 +16,15 @@ Regtestnet is also called:
 
 Note that the RPC port numbers differ for the various networks:
 
-- Mainnet = 11998
-- Testnet = 18398
-- Regtestnet = 18498
-
-As do the P2P ports:
-
 - Mainnet = 11999
 - Testnet = 18399
 - Regtestnet = 18499
+
+As do the P2P ports:
+
+- Mainnet = 11998
+- Testnet = 18398
+- Regtestnet = 18498
 
 # Back Up  Your Wallets
 
