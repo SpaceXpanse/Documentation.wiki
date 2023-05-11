@@ -1,7 +1,6 @@
-## Overview
+## [Overview](https://github.com/SpaceXpanse/Documentation/wiki/Overview)
 
-### [Step by step - from zero to hero](https://github.com/SpaceXpanse/Documentation/wiki/Overview)
-
+### Step by step - from zero to hero
 
 * [Step 0: Blockchain Basics](Blockchain-Basics)
 * [Step 1: SpaceXpanse Daemon](First-steps) <!-- &lt;= start here Using the two-em dash here - U+2E3A -->
@@ -17,16 +16,37 @@
 * [Step 6b: Mover Console](Mover-Console-Tutorial)
 * [Step 6c: Mover Unity](Unity-Mover-Tutorial)
 -->
+
 <!-- * [Prerequisites](Prerequisites) -->
+
+
+#### SpaceXpanse ROD blockchain 
+* [Specification](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf)
 
 ### ROD core wallet
 
 * [Build ROD core wallet](Build-spacexpansed)
-* [SpaceXpanse ROD Specifications](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf)
 * [Data Directory](Data-Directory)
-* [SpaceXpanse QT Toolkit](SpaceXpanse-QT-Toolkit)  
+* [spacexpanse.conf](spacexpanse.conf)
+* [Daemon Options](Daemon-Options)
 
-### libspex
+#### Tools
+* [SpaceXpanse QT Toolkit](SpaceXpanse-QT-Toolkit) 
+* [SpaceXpanse Daemon](Running-spacexpansed-for-Games)
+* [SpaceXpanse Daemon CLI](spacexpanse-cli)
+* [Regtest](Getting-Started-with-Regtestnet) 
+
+#### RPC Methods
+
+* [SpaceXpanse RPC Methods](SpaceXpanse-RPC-Methods)
+	* [Quick List](SpaceXpanse-RPC-Methods-List)
+	* [Complete Reference](SpaceXpanse-RPC-Methods-Reference)
+
+#### Atomic Transactions
+
+* [Atomic Transactions Tutorial](Atomic-Transactions)
+
+### libspex C++ library
 
 * [libspex Component Relationships](libspex-Component-Relationships)
 * [How to Compile libspex in Ubuntu 20.04.03](How-to-Compile-libspex-in-Ubuntu)
@@ -35,24 +55,24 @@
 
 ### Downloads
 
+#### Wallets
+* [ROD core wallets](https://github.com/SpaceXpanse/rod-core-wallet/releases)
+<!-- * [Get a Wallet](get-a-wallet)
+* [SpaceXpanse Electron wallet help](Electron-Help) 
+-->
+#### Other   
 * [Downloads for developers](Downloads)
 * [SpaceXpanse tutorials code](https://github.com/SpaceXpanse/Documentation/tree/main/Code)
-
-### Tools
-
-* [SpaceXpanse Daemon](Running-spacexpansed-for-Games)
-* [SpaceXpanse Daemon CLI](spacexpanse-cli)
-* [Regtest](Getting-Started-with-Regtestnet)
-
 
 #### Tutorials
 
 * [How to Wire Up libspex in C#](How-to-Wire-Up-libspex-in-C%23)
+* [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
 
 ##### Hello World!
 
-* [Hello World! C++](Hello-World-C--) 
-* [Hello World! C#](Hello-World!) 
+* [Hello World! C++](Hello-World-CXX) 
+* [Hello World! C#](Hello-World-CX) 
 * [Hello World! with SQLite](Hello-World-with-SQLite)
 
 ##### Mover Game
@@ -69,33 +89,11 @@
 
 * [forwardCallbackResult and Processing Moves](forwardCallbackResult-and-Processing-Moves) -->
 
-### RPC Methods
-
-* [SpaceXpanse RPC Methods](SpaceXpanse-RPC-Methods)
-	* [Quick List](SpaceXpanse-RPC-Methods-List)
-	* [Complete Reference](SpaceXpanse-RPC-Methods-Reference)
-
-#### Tutorials
-
-* [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
-
-### Atomic Transactions
-
-* [Atomic Transactions Tutorial](Atomic-Transactions)
-
-### Wallets
-
-* [Get a Wallet](get-a-wallet)
-* [SpaceXpanse Electron wallet help](Electron-Help)
-* [Daemon Options](Daemon-Options)
-* [spacexpanse.conf](spacexpanse.conf)
-
 ### Miscellaneous
 
-
-* [Get Some ROD](How-to-get-RODs)
-* [Game Engines](Game-Engines)
-* [Mining](How-to-get-RODs#i-mining)
+* [Game Engines](Game-Engines)  
+* [Get Some RODs](How-to-get-RODs)  
+* [ROD Mining](How-to-get-RODs#i-mining)
 
 
 
