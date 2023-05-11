@@ -19,13 +19,11 @@
 
 <!-- * [Prerequisites](Prerequisites) -->
 
-### Build ROD core wallet
+### ROD core wallet
 
 * [Build ROD core wallet](Build-spacexpansed)
 
-### SpaceXpanse ROD Specifications
-
-* [SpaceXpanse Specifications](https://github.com/SpaceXpanse/rod-core-wallet/tree/0.6.8/doc/spacexpanse/)
+* [SpaceXpanse ROD Specifications](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf)
 
 ### Downloads
 
