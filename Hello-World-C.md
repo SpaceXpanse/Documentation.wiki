@@ -1,6 +1,6 @@
 # Hello World C++
 
-99% of everything you need to know about creating games on the SpaceXpanse blockchain gaming platform is covered in this tutorial. Only a few topics aren't covered, such as game logic. 
+99% of everything you need to know about creating games and otherdApps on the SpaceXpanse Multiverse platform is covered in this tutorial. Only a few topics aren't covered, such as game logic. 
 
 While this is long, it is thorough and you will learn many core concepts:
 
@@ -513,7 +513,7 @@ Once that's done we can compile Hello World.
 
 There are separate tutorials to show you how to compile libspex. They have all the scripts and instructions needed. 
 
-**ON WINDOWS:** Finish the [How to Compile libspex](How-to-Compile-libspex) tutorial then return back here. If all goes well, you can complete that tutorial in a few minutes as it is very short. 
+**ON WINDOWS:** Finish the [How to Compile libspex in Windows](How-to-Compile-libspex-in-Windows) tutorial then return back here. If all goes well, you can complete that tutorial in a few minutes as it is very short. 
 
 **ON LINUX OR MAC OS X:** Consult the [How to Compile libspex in Ubuntu document](How-to-Compile-libspex-in-Ubuntu) for how to build libspex. 
 
@@ -601,21 +601,21 @@ To run spacexpansed properly configured for games like our Hello World game, run
 - -wallet=game.dat
 - -server=1
 - -rpcallowip=127.0.0.1
-- -zmqpubhashtx=tcp://127.0.0.1:28332
-- -zmqpubhashblock=tcp://127.0.0.1:28332
-- -zmqpubrawblock=tcp://127.0.0.1:28332
-- -zmqpubrawtx=tcp://127.0.0.1:28332
-- -zmqpubgameblocks=tcp://127.0.0.1:28332
+- -zmqpubhashtx=tcp://127.0.0.1:29050 
+- -zmqpubhashblock=tcp://127.0.0.1:29050 
+- -zmqpubrawblock=tcp://127.0.0.1:29050 
+- -zmqpubrawtx=tcp://127.0.0.1:29050 
+- -zmqpubgameblocks=tcp://127.0.0.1:29050 
 
 Or, all on 1 line:
 
-	-rpcuser=user -rpcpassword=password -wallet=game.dat -server=1 -rpcallowip=127.0.0.1 -zmqpubhashtx=tcp://127.0.0.1:28332 -zmqpubhashblock=tcp://127.0.0.1:28332 -zmqpubrawblock=tcp://127.0.0.1:28332 -zmqpubrawtx=tcp://127.0.0.1:28332 -zmqpubgameblocks=tcp://127.0.0.1:28332
+	-rpcuser=user -rpcpassword=password -wallet=game.dat -server=1 -rpcallowip=127.0.0.1 -zmqpubhashtx=tcp://127.0.0.1:29050 -zmqpubhashblock=tcp://127.0.0.1:29050 -zmqpubrawblock=tcp://127.0.0.1:29050 -zmqpubrawtx=tcp://127.0.0.1:29050 -zmqpubgameblocks=tcp://127.0.0.1:29050 
 
 **NOTE:** You can change rpcuser name and the rpcpassword. Also, in this example we're using the game wallet. It resides in the "game.dat" folder in the [data directory](Data-Directory). If you wish to use the main wallet in the data directory folder, you can simply delete "-wallet=game.dat" and spacexpansed will default to it. 
 
 In a command prompt, navigate to the folder where you have spacexpansed (it's included with the SpaceXpanse QT wallet download and in the same folder as spacexpanse-cli). Start spacexpansed as shown below. (Remember to add "./" at the beginning in Linux or OS X.)
 
-	spacexpansed -rpcuser=user -rpcpassword=password -wallet=game.dat -server=1 -rpcallowip=127.0.0.1 -zmqpubhashtx=tcp://127.0.0.1:28332 -zmqpubhashblock=tcp://127.0.0.1:28332 -zmqpubrawblock=tcp://127.0.0.1:28332 -zmqpubrawtx=tcp://127.0.0.1:28332 -zmqpubgameblocks=tcp://127.0.0.1:28332
+	spacexpansed -rpcuser=user -rpcpassword=password -wallet=game.dat -server=1 -rpcallowip=127.0.0.1 -zmqpubhashtx=tcp://127.0.0.1:29050 -zmqpubhashblock=tcp://127.0.0.1:29050 -zmqpubrawblock=tcp://127.0.0.1:29050 -zmqpubrawtx=tcp://127.0.0.1:29050 -zmqpubgameblocks=tcp://127.0.0.1:29050 
 
 spacexpansed will immediately begin scrolling information and adding more as blocks come in.
 
@@ -645,27 +645,27 @@ The host should be the local host or 127.0.0.1.
 
 	http://user:password@127.0.0.1:port
 
-The port depends upon which chain we want to run. Recall from [Choose Which Chain to Run On](#Choose-Which-Chain-to-Run-On) that the port number for mainnet, testnet and regtest are 11998, 18398 and 18498, respectively. We're going to run on mainnet. 
+The port depends upon which chain we want to run. Recall from [Choose Which Chain to Run On](#Choose-Which-Chain-to-Run-On) that the port number for mainnet, testnet and regtest are 11999, 18399 and 18499, respectively. We're going to run on mainnet. 
 
-	http://user:password@127.0.0.1:11998
+	http://user:password@127.0.0.1:11999
 
 That completes our RPC URL. 
 
 So far to run hello, we have:
 
-	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11998"
+	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11999"
 
 We set our game RPC port to 29050. This could be any free port and is completely arbitrary. This is our command so far. 
 
-	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11998" --game_rpc_port=29050 
+	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11999" --game_rpc_port=29050 
 
 Hello World is very simple and doesn't require a database, so we set storage to "memory".
 
-	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11998" --game_rpc_port=29050 --storage_type=memory 
+	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11999" --game_rpc_port=29050 --storage_type=memory 
 
 We don't need to set a data directory if we're not using SQLite or lmdb, but let's just set one anyways.
 
-	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11998" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
+	hello --spacexpanse_rpc_url="http://user:password@127.0.0.1:11999" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
 
 Our options/flags to run hello are complete. 
 
@@ -679,11 +679,11 @@ This is the network that you would use for development. It is here for informati
 
 Running on the regtest chain will look like this:
 
-	./hello --spacexpanse_rpc_url="http://user:password@localhost:18498" --game_rpc_port=29050  --storage_type=memory --datadir=/tmp/spacexpansegame
+	./hello --spacexpanse_rpc_url="http://user:password@localhost:18499" --game_rpc_port=29050  --storage_type=memory --datadir=/tmp/spacexpansegame
 
 Or on Windows like this:
 
-	hello.exe --spacexpanse_rpc_url="http://user:password@localhost:18498" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
+	hello.exe --spacexpanse_rpc_url="http://user:password@localhost:18499" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
 
 ### Mainnet
 
@@ -691,11 +691,11 @@ Real games run on mainnet. You should use this to see actual, real-world results
 
 Running on mainnet will look like this (these are the options we created above):
 
-	./hello --spacexpanse_rpc_url="http://user:password@localhost:11998" --game_rpc_port=29050  --storage_type=memory --datadir=/tmp/spacexpansegame
+	./hello --spacexpanse_rpc_url="http://user:password@localhost:11999" --game_rpc_port=29050  --storage_type=memory --datadir=/tmp/spacexpansegame
 
 Or on Windows like this:
 
-	hello.exe --spacexpanse_rpc_url="http://user:password@localhost:11998" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
+	hello.exe --spacexpanse_rpc_url="http://user:password@localhost:11999" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/spacexpansegame
 
 ### Real-world Hello World
 
