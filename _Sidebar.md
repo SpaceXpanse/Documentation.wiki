@@ -22,6 +22,7 @@
 
 ### SpaceXpanse ROD blockchain 
 * [Specification](https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf)
+* [Atomic Transactions Tutorial](Atomic-Transactions)
 
 ### ROD core wallet
 
@@ -41,10 +42,6 @@
 * [SpaceXpanse RPC Methods](SpaceXpanse-RPC-Methods)
 	* [Quick List](SpaceXpanse-RPC-Methods-List)
 	* [Complete Reference](SpaceXpanse-RPC-Methods-Reference)
-
-#### Atomic Transactions
-
-* [Atomic Transactions Tutorial](Atomic-Transactions)
 
 ### libspex C++ library
 
