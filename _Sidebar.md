@@ -96,7 +96,7 @@
 * [SpaceXpanse QT Toolkit](SpaceXpanse-QT-Toolkit)
 * [Get Some ROD](How-to-get-RODs)
 * [Game Engines](Game-Engines)
-* [Mining](How-to-get-RODs#Mining)
+* [Mining](How-to-get-RODs#i-mining)
 
 
 
