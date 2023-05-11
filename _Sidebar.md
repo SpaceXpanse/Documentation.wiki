@@ -10,7 +10,7 @@
 * [Step 3b: Compile libspex in Windows](How-to-Compile-libspex-in-Windows)
 * [Step 3b: Compile libspex in Ubuntu](How-to-Compile-libspex-in-Ubuntu)
 * [Step 4: Run SpaceXpanse Daemon for Games](Running-spacexpansed-for-Games)
-* [Step 5: Hello World! in C++](Hello-World-C--)
+* [Step 5: Hello World! in C++](Hello-World-C)
 * [Step 5: Hello World! in C#](Hello-World!)
 * [Step 5: Hello World! with SQLite](Hello-World-with-SQLite)
 * [Step 6a: Mover Overview](Mover)
