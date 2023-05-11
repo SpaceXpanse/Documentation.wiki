@@ -28,12 +28,15 @@ To find available crypto exchanges, follow this [link](https://coinpaprika.com/c
 
 ## III. Get them for FREE
 - Using a crypto faucet that rewards you with small amounts of crypto coins for completing tasks, such as watching ads, playing games, or filling out surveys. You will need to have a crypto wallet address to receive the coins. You will also need to be patient, as faucets usually pay very little and have withdrawal limits.
-https://graviex.net/faucets/list -  look for ROD
-https://xeggex.com/faucet - look for ROD
-https://faucet.mecrypto.club/ROD/ - only miners can claim
+https://graviex.net/faucets/list -  look for ROD  
+https://xeggex.com/faucet - look for ROD  
+https://faucet.mecrypto.club/ROD/ - only miners can claim  
 
 ## IV. Using liquidity pools and/or atomic swaps
 - Liquidity Pools work similar to how pools work on DEX platforms such as Pancakeswap and Uniswap.  
-Users who add liquidity to a pool are called 'liquidity providers' and they must provide liquidity in both assets. Liquidity providers earn a portion of any trade fees collected from trades in the pool. If a liquidity provider is providing 50% of the liquidity in the pool, then they will earn 50% of the trade fees collected on every trade in the pool. You may remove your liquidity at any time. The prices paid by traders in a pool are based solely upon the liquidity in the pool. This is commonly referred to as 'Automated Market Making'.
+Users who add liquidity to a pool are called 'liquidity providers' and they must provide liquidity in both assets. Liquidity providers earn a portion of any trade fees collected from trades in the pool. If a liquidity provider is providing 50% of the liquidity in the pool, then they will earn 50% of the trade fees collected on every trade in the pool. You may remove your liquidity at any time. The prices paid by traders in a pool are based solely upon the liquidity in the pool. This is commonly referred to as 'Automated Market Making'.  
+
+For now you can do this at Xeggex [liquidity pools](https://xeggex.com/markets?tab=l) and their swap function when become available again. 
+
 ------------
 ¹*Until difficulty risen enough to be almost impossible to find a block that way*.
