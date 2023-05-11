@@ -1,4 +1,4 @@
-#  Hello World!
+#  Hello World in C#
 
 This code sample is minimalistic. It's goal is to demonstrate how to wire up an application with the SpaceXpanse platform quickly and easily. 
 
