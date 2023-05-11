@@ -1,1 +1,1 @@
-Footer
+Use the sidebar in the right to navigate through the documentation
