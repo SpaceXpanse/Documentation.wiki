@@ -53,6 +53,10 @@
 * [How to Compile libspex in Ubuntu 22.04](How-to-Compile-libspex-in-Ubuntu-22.04)
 * [How to Compile libspex in Windows](How-to-Compile-libspex-in-Windows)
 
+### SpaceXpance-Metaverse-Simulator 
+
+* [Documentation](https://github.com/SpaceXpanse/Metaverse/wiki)  
+
 ### Downloads
 
 #### Wallets
@@ -60,7 +64,8 @@
 <!-- * [Get a Wallet](get-a-wallet)
 * [SpaceXpanse Electron wallet help](Electron-Help) 
 -->
-#### Other   
+#### Other
+* [SpaceXpanse Metaverse Simulator](https://github.com/SpaceXpanse/Metaverse/releases)     
 * [Downloads for developers](Downloads)
 * [SpaceXpanse tutorials code](https://github.com/SpaceXpanse/Documentation/tree/main/Code)
 
