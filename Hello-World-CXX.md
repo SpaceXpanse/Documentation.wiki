@@ -596,10 +596,11 @@ Open them up when they are required and navigate to the appropriate paths.
 
 To run spacexpansed properly configured for games like our Hello World game, run it with the following options. 
 
-- -rpcuser=user
-- -rpcpassword=password
-- -wallet=game.dat
+- -rpcuser=YOURUSER
+- -rpcpassword=YOURPASSWORD
+- -wallet=YOURWALLET
 - -server=1
+- -listen=1
 - -rpcallowip=127.0.0.1
 - -zmqpubhashtx=tcp://127.0.0.1:29050 
 - -zmqpubhashblock=tcp://127.0.0.1:29050 
@@ -609,13 +610,13 @@ To run spacexpansed properly configured for games like our Hello World game, run
 
 Or, all on 1 line:
 
-	-rpcuser=user -rpcpassword=password -wallet=game.dat -server=1 -rpcallowip=127.0.0.1 -zmqpubhashtx=tcp://127.0.0.1:29050 -zmqpubhashblock=tcp://127.0.0.1:29050 -zmqpubrawblock=tcp://127.0.0.1:29050 -zmqpubrawtx=tcp://127.0.0.1:29050 -zmqpubgameblocks=tcp://127.0.0.1:29050 
+	-rpcuser=YOURUSER -rpcpassword=YOURRASSWORD -wallet=YOURWALLET -server=1 -listen=1 -rpcallowip=127.0.0.1 -zmqpubhashtx=tcp://127.0.0.1:29050 -zmqpubhashblock=tcp://127.0.0.1:29050 -zmqpubrawblock=tcp://127.0.0.1:29050 -zmqpubrawtx=tcp://127.0.0.1:29050 -zmqpubgameblocks=tcp://127.0.0.1:29050 
 
-**NOTE:** You can change rpcuser name and the rpcpassword. Also, in this example we're using the game wallet. It resides in the "game.dat" folder in the [data directory](Data-Directory). If you wish to use the main wallet in the data directory folder, you can simply delete "-wallet=game.dat" and spacexpansed will default to it. 
+**NOTE:** You can change rpcuser name and the rpcpassword. Also, in this example we're using a wallet. It resides in the "YOURWALLET" folder in the [data directory](Data-Directory). If you wish to use the main wallet in the data directory folder, you can simply delete "-wallet=YOURWALLET" and spacexpansed will default to it. 
 
 In a command prompt, navigate to the folder where you have spacexpansed (it's included with the SpaceXpanse QT wallet download and in the same folder as spacexpanse-cli). Start spacexpansed as shown below. (Remember to add "./" at the beginning in Linux or OS X.)
 
-	spacexpansed -rpcuser=user -rpcpassword=password -wallet=game.dat -server=1 -rpcallowip=127.0.0.1 -zmqpubhashtx=tcp://127.0.0.1:29050 -zmqpubhashblock=tcp://127.0.0.1:29050 -zmqpubrawblock=tcp://127.0.0.1:29050 -zmqpubrawtx=tcp://127.0.0.1:29050 -zmqpubgameblocks=tcp://127.0.0.1:29050 
+	spacexpansed -rpcuser=user -rpcpassword=password -wallet=game -server=1 -listen=1 -rpcallowip=127.0.0.1 -zmqpubhashtx=tcp://127.0.0.1:29050 -zmqpubhashblock=tcp://127.0.0.1:29050 -zmqpubrawblock=tcp://127.0.0.1:29050 -zmqpubrawtx=tcp://127.0.0.1:29050 -zmqpubgameblocks=tcp://127.0.0.1:29050 
 
 spacexpansed will immediately begin scrolling information and adding more as blocks come in.
 
