@@ -93,4 +93,4 @@ Make certain that you've reviewed the tutorial on SQLite as that is probably the
 The next thing to do is to explore other documentation linked in the sidebar navigation. There's a wealth of information there and most is very easy to get through quickly.
 
 ## Developer Support
-If you have questions, visit the [SpaceXpanse Multiverse Discord channel](https://discord.gg/uPJdncgrBe). You can ask questions and get answers there.
+If you have questions, visit the [SpaceXpanse Multiverse Disscussions](https://github.com/orgs/SpaceXpanse/discussions). You can ask questions and get answers there.
