@@ -48,7 +48,7 @@ Read [libspex component relationships](https://github.com/SpaceXpanse/Documentat
 
 In order to stay up-to-date with the latest improvements and feature additions, it's recommended to compile libspex on your own. Using git will keep your libspex code fresh with the latest version and compiling is very simple with the provided scripts in the "HOW TO" documents below.
 
-See [here to compile libspex in Windows](https://github.com/SpaceXpanse/Documentation/wiki/How-to-compile-libxayagame-in-Windows) or [here to compile libspex  in Ubuntu](https://github.com/SpaceXpanse/Documentation/wiki/How-to-Compile-libxayagame-in-Ubuntu).
+See [here to compile libspex in Windows](https://github.com/SpaceXpanse/Documentation/wiki/How-to-compile-libspex-in-Windows) or [here to compile libspex  in Ubuntu](https://github.com/SpaceXpanse/Documentation/wiki/How-to-Compile-libspex-in-Ubuntu).
 
 Step 4: Run libspex for Games
 In Step 1 above we learned about the SpaceXpanse daemon, spacexpansed, and how to issue some RPC commands to it. There was quite a bit in there.
@@ -60,9 +60,9 @@ If you encounter any errors while trying to run a game or application, the first
 ## Step 5: Hello World!
 Hello World is a simple SpaceXpanse game that you can build. Once you've finished, you'll have mastered 90% of everything you need to know to build your own games on the SpaceXpanse Multiverse platform.
 
-[Hello World in C++](https://github.com/SpaceXpanse/Documentation/wiki/Hello-World-C--) is a long, thorough tutorial where you code every line and where every line is explained in detail.
+[Hello World in C++](https://github.com/SpaceXpanse/Documentation/wiki/Hello-World-CXX) is a long, thorough tutorial where you code every line and where every line is explained in detail.
 
-[Hello World in C#](https://github.com/SpaceXpanse/Documentation/wiki/Hello-World!) is a quicker tutorial that focuses on the bare basics of the SpaceXpanse platform. Pre-compiled binaries for libspex are included with the sample solution so you can run it immediately, set break points, and dive straight into the code. The tutorial itself includes videos and walks you through all the most important aspects of building a game on the SpaceXpanse platform without getting into too much nitty-gritty details. For those details, the code is extensively commented, and you can study those on your own.
+[Hello World in C#](https://github.com/SpaceXpanse/Documentation/wiki/Hello-World-CX) is a quicker tutorial that focuses on the bare basics of the SpaceXpanse platform. Pre-compiled binaries for libspex are included with the sample solution so you can run it immediately, set break points, and dive straight into the code. The tutorial itself includes videos and walks you through all the most important aspects of building a game on the SpaceXpanse platform without getting into too much nitty-gritty details. For those details, the code is extensively commented, and you can study those on your own.
 
 [Hello World! with SQLite](https://github.com/SpaceXpanse/Documentation/wiki/Hello-World-with-SQLite) is a C++ console application tutorial that shows you how to use spacexpanse::SQLiteGame. Before you start on your own game, you should read this. SQLiteGame makes developing your blockchain game far easier than using a CachingGame. Further, you can build MASSIVE game worlds with SQLiteGame. This is most likely how you will choose to make your game.
 
