@@ -2,7 +2,7 @@
 [**HOME**](https://github.com/SpaceXpanse/Documentation/wiki)
 
 ### Step by step - from zero to hero
-* [Overview](https://github.com/SpaceXpanse/Documentation/wiki#quick-overview-or-spacexpanse-multiverse-101)
+* [Overview](https://github.com/SpaceXpanse/Documentation/wiki#spacexpanse-multiverse-101)
 * [Step 0: Blockchain Basics](Blockchain-Basics)
 * [Step 1: SpaceXpanse Daemon](First-steps) <!-- &lt;= start here Using the two-em dash here - U+2E3A -->
 * [Step 2: The Game State Processor](The-Game-Processor)
