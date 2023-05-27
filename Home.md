@@ -1,4 +1,4 @@
-# SpaceXpanse Multiverse Documentation
+# SpaceXpanse Multiverse platform documentation
 
 ### All the information will be placed here in a meaningful structured way 
 
@@ -85,18 +85,19 @@ The [Mover sample game in C# with Unity](https://github.com/SpaceXpanse/Document
 
 Both the Mover console and Mover Unity games are the exact same game, just as with Hello World above. You could easily write your own Mover game in Java, Ruby, Python, or any other modern programming language just by porting the code for the callbacks properly and then wiring up libspex as described in other documents.
 
+
+## SpaceXpanse Metaverse Simulator as part of the platform
+
+[SpaceXpanse Metaverse Simulator](https://github.com/SpaceXpanse/Metaverse/wiki) is a simulator based on Newtonian mechanics. Its playground is our solar system with many of its major bodies – the sun, planets and moons. You take control of a spacecraft – either historic, hypothetical, or purely science fiction. SpaceXpanse Metaverse Simulator is unlike most commercial computer games with a space theme – there are no predefined missions to complete (except the ones you set yourself), no aliens to destroy and no goods to trade. Instead, you will get a pretty good idea about what is involved in real space flight – how to plan an ascent into orbit, how to rendezvous with a space station, or how to fly to another planet. It is more difficult, but also more of a challenge. Some people get hooked, others get bored. Finding out for yourself is easy – simply give it a try. SpaceXpanse Metaverse Simulator is free, so you don’t need to invest more than a bit of your spare time.
+
+SpaceXpanse Metaverse Simulator, or SpaceXpanse for short, is a community project. Its core is just the skeleton that defines the rules of the simulated world (the physical model) that can be controlled just through its API. A basic solar system and some spacecraft (real and fictional) are included, but you can get a lot more with add-on modules developed by other enthusiasts in the SpaceXpanse community. There can be add-ons for nearly every spacecraft that ever flew (and quite a few that never got beyond the drawing board), for many more celestial bodies in the solar system (or entirely new fictional systems), for enhanced instruments, and much more.
+
 ## Next...
 If you've completed the above steps, you're in a very good position to begin programming your own blockchain-based dapp/game.
 
 Make certain that you've reviewed the tutorial on SQLite as that is probably the best choice for you to create a game on the SpaceXpanse Multiverse platform.
 
 The next thing to do is to explore other documentation linked in the sidebar navigation. There's a wealth of information there and most is very easy to get through quickly.
-
-## SpaceXpanse Metaverse Simulator as part of SpaceXpanse Multiverse platform
-
-[SpaceXpanse Metaverse Simulator](https://github.com/SpaceXpanse/Metaverse/wiki) is a simulator based on Newtonian mechanics. Its playground is our solar system with many of its major bodies – the sun, planets and moons. You take control of a spacecraft – either historic, hypothetical, or purely science fiction. SpaceXpanse Metaverse Simulator is unlike most commercial computer games with a space theme – there are no predefined missions to complete (except the ones you set yourself), no aliens to destroy and no goods to trade. Instead, you will get a pretty good idea about what is involved in real space flight – how to plan an ascent into orbit, how to rendezvous with a space station, or how to fly to another planet. It is more difficult, but also more of a challenge. Some people get hooked, others get bored. Finding out for yourself is easy – simply give it a try. SpaceXpanse Metaverse Simulator is free, so you don’t need to invest more than a bit of your spare time.
-
-SpaceXpanse Metaverse Simulator, or SpaceXpanse for short, is a community project. Its core is just the skeleton that defines the rules of the simulated world (the physical model) and can be controlled through its API. A basic solar system and some spacecraft (real and fictional) are included, but you can get a lot more with add-on modules developed by other enthusiasts in the SpaceXpanse community. There can be add-ons for nearly every spacecraft that ever flew (and quite a few that never got beyond the drawing board), for many more celestial bodies in the solar system (or entirely new fictional systems), for enhanced instruments, and much more.
 
 ## Developer Support
 If you have questions, visit the [SpaceXpanse Multiverse Disscussions](https://github.com/orgs/SpaceXpanse/discussions). You can ask questions and get answers there.
