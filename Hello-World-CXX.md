@@ -1,6 +1,6 @@
 # Hello World in C++
 
-99% of everything you need to know about creating games and otherdApps on the SpaceXpanse Multiverse platform is covered in this tutorial. Only a few topics aren't covered, such as game logic. 
+99% of everything you need to know about creating games and other dApps on the SpaceXpanse Multiverse platform is covered in this tutorial. Only a few topics aren't covered, such as game logic. 
 
 While this is long, it is thorough and you will learn many core concepts:
 
