@@ -588,7 +588,7 @@ We're going to need 3 command prompts or terminals.
 2. To run hello 
 3. To execute RPC commands with spacexpanse-cli and curl
 
-![hello and daemons](img/spacexpansed-hello-spacexpanse-cli.png)
+<!--- ![hello and daemons](img/spacexpansed-hello-spacexpanse-cli.png) --->
 
 Open them up when they are required and navigate to the appropriate paths. 
 
